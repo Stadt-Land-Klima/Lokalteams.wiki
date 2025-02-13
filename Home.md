@@ -1,4 +1,4 @@
-# Inhalt
+# Handbuch
 0. Über Stadt.Land.Klima!
 1. Mitmachen
 1. Was ist ein Lokalteam?
