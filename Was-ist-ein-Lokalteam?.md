@@ -6,5 +6,5 @@ Im konkreten Fall kann die Mitarbeit der Klimamanagerin, des Klimamanagers einen
 ## Organisation
 ### Anschließen an vorhandene lokale (Klima-)Gruppen, Initiativen, Vereinen
 ### eigenen Verein gründen
-# Rechtliches
-# Elevatorpitch/Kurzvorstellung
+## Rechtliches
+## Elevatorpitch/Kurzvorstellung
