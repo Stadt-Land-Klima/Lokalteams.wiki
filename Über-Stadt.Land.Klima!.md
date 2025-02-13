@@ -15,4 +15,5 @@ Wie geht es weiter? Wir bauen Stadt.Land.Klima! laufend aus. Neben neuen Funktio
 
 Wir leben vom freiwilligen Engagement unserer Mitglieder. Niemand erhält ein Gehalt oder eine Aufwandsentschädigung. Trotzdem fallen Kosten an: für den Internetauftritt, die Organisation von Veranstaltungen oder Werbemittel. 1000 Euro hat uns Fridays for Future dafür bereitgestellt, mehr sind langfristig nötig.
 
-Damit unsere Lokalteams in Zukunft eigenständig an unserer Vision arbeiten können, sind wir auf Spenden angewiesen. Aktuell noch über den gemeinnützigen Together for Future e. V., in Zukunft über unseren eigenen Verein. Deine Beteiligung hilft uns dabei!
+Damit unsere Lokalteams in Zukunft eigenständig an unserer Vision arbeiten können, sind wir auf Spenden angewiesen. 
+Getragen wird das Projekt durch den gemeinnützigen Verein Stadt.Land.Klima. e.V.
