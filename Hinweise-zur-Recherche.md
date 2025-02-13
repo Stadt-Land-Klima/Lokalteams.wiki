@@ -13,9 +13,18 @@ In manchen Fällen, z. B. bei sehr kleinen Kommunen, können persönliche Inform
 Nutze bei deinen Recherchen bitte die alternative Suchmaschine: [Ecosia](https://www.ecosia.org/)
 
 Auch kannst du den alternativen [Ecosia Browser](https://www.ecosia.org/) nutzen.
+## Wie kommen ich an Daten? 
+
+* Durch klassische Internetrecherche
+* Über Presseartikel und Screening der lokalen Presse
+* In Zusammenarbeit mit der Stadtverwaltung (dem Klimaschutzmanagement)
+* In Zusammenarbeit mit anderen Initiativen, z.B. dem Radentscheid Lüneburg, ADFC Lüneburg, etc.
+* Durch Anfragen an Unternehmen und deren Verbände
+
 ## Recherche-Strategie
 Es gibt verschiedene Vorgehensweise bei der Recherche:
 * In der Gruppe: Man trifft sich und recherchiert gemeinsam Maßnahme für Maßnahme. Nach jeder Maßnahmenrecherche bewertet man den erreichten Stand.
 * Einzelrecherche: Die verschiedenen Maßnahmen werden an die Mitglieder des Lokalteams nach Kompetenz und/oder Sektoren aufgeteilt. In der Gruppe entscheidet ihr ob die Maßnahme gleich bewertet wird oder die Bewertung erst in der Gruppe gemacht wird.
 
-Erfahrungen von Lokalteams bei ihrer Recherche 
+
+[[Erfahrungsberichte: Wie kommen wir an Daten?]]
