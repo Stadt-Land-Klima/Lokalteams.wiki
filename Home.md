@@ -17,6 +17,7 @@
 * lokale Presse
 * lokale Influencer
 4. [[Marketing]]
-* Corporate Design
+* [Corporate Design](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Marketing#corporate-design)
+* [Kommunikation Ranking](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Marketing#kommunikation-ranking)
 5. [[Beispiele und Erfahrungsberichte]]
 
