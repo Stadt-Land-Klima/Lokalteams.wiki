@@ -1,0 +1,21 @@
+Vor der **Bewertung** des Stands deiner Kommune in Sachen Klimaschutz steht eine umfassende **Recherche**.
+
+Die Informationen und Daten zur Bewertung des Stands der Erfüllung der Maßnahmen in deiner Kommune muss du meist selbst recherchieren.
+Bei den Recherchen bist du auf das Internet und den darin von der Kommune und den Stadtwerken bzw. Grundversorger veröffentlichten Informationen und Daten angewiesen.
+Kommunen nutzen auch das Ratsinformationssystem. Für die anderen relevanten Organisationen bist du auf deren Website angewiesen.
+
+Alle Informationen zu den Maßnahmen, die in die Bewertung des Stands der Umsetzung einfließen, sind als Quelle im Backend abzugeben.
+
+**Ein wichtiger Grundsatz: Was nicht öffentlich ist, ist nicht vorhanden. Transparenz von Politik und Verwaltung ist ein grundlegendes demokratisches Prinzip.**
+
+In manchen Fällen, z. B. bei sehr kleinen Kommunen, können persönliche Informationen, die belegt sein müssen, in die Recherche einfließen. Bitte auch hier die Quelle nennen.
+
+Nutze bei deinen Recherchen bitte die alternative Suchmaschine: [Ecosia](https://www.ecosia.org/)
+
+Auch kannst du den alternativen [Ecosia Browser](https://www.ecosia.org/) nutzen.
+## Recherche-Strategie
+Es gibt verschiedene Vorgehensweise bei der Recherche:
+* In der Gruppe: Man trifft sich und recherchiert gemeinsam Maßnahme für Maßnahme. Nach jeder Maßnahmenrecherche bewertet man den erreichten Stand.
+* Einzelrecherche: Die verschiedenen Maßnahmen werden an die Mitglieder des Lokalteams nach Kompetenz und/oder Sektoren aufgeteilt. In der Gruppe entscheidet ihr ob die Maßnahme gleich bewertet wird oder die Bewertung erst in der Gruppe gemacht wird.
+
+Erfahrungen von Lokalteams bei ihrer Recherche 
