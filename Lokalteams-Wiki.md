@@ -1,4 +1,4 @@
-# Lokalteams wiki!
+# Inhalt
 
 1. Onboarding
 1. Was ist ein Lokalteam?
