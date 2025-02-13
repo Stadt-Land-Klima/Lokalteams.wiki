@@ -10,6 +10,7 @@
 * Elevatorpitch/Kurzvorstellung
 2. [[Wie gründet man ein Lokalteam?]]
 * Ich bin allein, was kann ich tun?
+2. [[Hinweise zur Recherche]]
 3. [[Wie spreche ich mit der Politik und Verwaltung?]]
 * 
 4. [[Wie arbeite man mit Medien/Presse?]]
