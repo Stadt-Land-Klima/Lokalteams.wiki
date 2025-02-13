@@ -1,2 +1,0 @@
-Beim Online-Onboarding stellen wir uns vor, erläutern das Portal und zeigen, wie im Backend gearbeitet wird, geben Tipps zum Recherchieren. 
-Die Termine und den Zugang findest du auf der [Website unter Mitmachen](https://www.stadt-land-klima.de/mitmachen)

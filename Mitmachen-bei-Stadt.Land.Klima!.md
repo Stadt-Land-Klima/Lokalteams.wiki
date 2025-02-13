@@ -1,0 +1,8 @@
+Du kannst dich bei Stadt.Land.Klima! an verschieden Stellen engagieren.
+- als Klimachecker arbeitest du an der Bewertung deiner Kommune
+- als Entwickler arbeitest du an der Web-App mit oder baust das Portal mit auf
+- oder du bringst deine Kompetenzen in Aufbau und Weiterentwicklung der Organisation ein.
+
+
+Beim Online-Onboarding stellen wir uns vor, erläutern das Portal und zeigen, wie im Backend gearbeitet wird, geben Tipps zum Recherchieren. 
+Die Termine und den Zugang findest du auf der [Website unter Mitmachen](https://www.stadt-land-klima.de/mitmachen)
