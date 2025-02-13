@@ -31,6 +31,8 @@ Instagram
 
 <img width="600" alt="grafik" src="https://github.com/user-attachments/assets/79d9baa7-05fd-478f-bc56-abbb5f3b37f6" />
 
+&nbsp;
+
 Plakat
 
 <img width="400" alt="grafik" src="https://github.com/user-attachments/assets/c4f6abed-6e40-4c51-95fb-d9ca0f1a85dd" />
