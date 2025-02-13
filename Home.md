@@ -18,5 +18,5 @@
 * lokale Influencer
 4. [[Marketing]]
 * Corporate Design
-5. [[Beispiele]]
+5. [[Beispiele und Erfahrungsberichte]]
 
