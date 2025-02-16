@@ -8,3 +8,5 @@ Hat deine Kommune den Klimanotstand ausgerufen?
 Sollte das der Fall sein, kannst du dich bei der Argumentation und Begründung deiner Vorschläge und Aktionen darauf beziehen.
 
 Weiteree Informationen vom [Umweltbundesamt](https://www.umweltbundesamt.de/deutsche-kommunen-rufen-den-klimanotstand-aus)
+
+[[Wie spreche ich mit der Politik und Verwaltung?]]
