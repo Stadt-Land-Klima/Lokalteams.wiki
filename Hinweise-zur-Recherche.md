@@ -2,7 +2,7 @@ Vor der **Bewertung** des Stands deiner Kommune in Sachen Klimaschutz steht eine
 
 Die Informationen und Daten zur Bewertung des Stands der Erfüllung der Maßnahmen in deiner Kommune muss du meist selbst recherchieren.
 Bei den Recherchen bist du auf das Internet und den darin von der Kommune und den Stadtwerken bzw. Grundversorger veröffentlichten Informationen und Daten angewiesen.
-Kommunen nutzen auch das Ratsinformationssystem. Für die anderen relevanten Organisationen bist du auf deren Website angewiesen.
+Kommunen nutzen auch Ratsinformationssysteme [Wikipedia ](https://de.wikipedia.org/wiki/Ratsinformationssystem). Für die anderen relevanten Organisationen bist du auf deren Website angewiesen.
 
 Alle Informationen zu den Maßnahmen, die in die Bewertung des Stands der Umsetzung einfließen, sind als Quelle im Backend abzugeben.
 
