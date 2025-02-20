@@ -1,1 +1,2 @@
-## * [[Kommunikationshilfen]]
+### * [[Kommunikationshilfen]]
+### * [[Beispiel: KI-Webinar]]
