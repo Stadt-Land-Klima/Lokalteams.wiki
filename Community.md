@@ -1,4 +1,12 @@
-Das [Community Canvas](https://community-canvas.org/) hilf Gemeinschaften aufzubauen.
+## Was ist eine Community
+»Eine Community ist
+
+… eine Gruppe von Menschen mit den gleichen starken gemeinsamen Interessen, Werten und Erfahrungen, die sich regelmäßig on- oder offline treffen, die Erfahrungen austauschen und Aktivitäten unternehmen, um ein gemeinsames Ziel zu erreichen. Dieses Ziel basiert auf einem zugrunde liegenden Zweck, der die Mitglieder zusammenbringt und motiviert.« _(Tanja Laub)_ 
+
+Eine ausführliche Beschreibung findest du untern: https://www.communitymanagement.de/was-ist-eine-community/
+
+## Community Canvas
+Das [Community Canvas](https://community-canvas.org/) hilf Gemeinschaften strategisch aufzubauen.
 
 Es gibt umfangreiche Dokumente (auch in Deutsch): https://community-canvas.org/translations#german
 
