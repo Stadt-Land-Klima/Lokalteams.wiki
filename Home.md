@@ -2,6 +2,7 @@
 0. [[Über Stadt.Land.Klima!]]
 1. [[Mitmachen bei Stadt.Land.Klima!]]
 1. [[Was ist ein Lokalteam?]]
+* [Community](Community)
 * Aufgaben
 * Organisation
    * Anschließen an vorhandene lokale (Klima-)Gruppen, Initiativen, Vereinen
