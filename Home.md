@@ -14,6 +14,7 @@
 2. [[Hinweise zur Recherche]]
 3. [[Wie spreche ich mit der Politik und Verwaltung?]]
 * [[Argumentationshilfen]]
+* [Anschriften der Gemeinde- und Stadtverwaltungen](https://www.statistikportal.de/de/veroeffentlichungen/anschriftenverzeichnis)
 4. [[Wie arbeite man mit Medien/Presse?]]
 * lokale Presse
 * lokale Influencer
