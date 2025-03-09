@@ -1,11 +1,12 @@
 # Fahrplan für Gespräche
 ## Warum solltest du Gespräche mit Kommunalpolitiker:innen und der Verwaltung suchen?
-**1. Die Bewertung deiner Kommune ist fertig. **
+**1. Die Bewertung deiner Kommune ist fertig.**
 * Du möchtest die Ergebnisse vorstellen
 * Du hast Maßnahmen entdeckt, die in deiner Kommune noch nicht zufriedenstellend angegangen sind
 * Du hast Vorschläge, wie Maßnahmen besser, schneller, effektiver … umgesetzt werden können
 * Du bist unzufrieden und willst Frust loswerden
-****2. Dir fehlen Informationen für die Bewertung ****
+
+****2. Dir fehlen Informationen für die Bewertung****
 * Fragen kostet nichts, auch wenn die Veröffentlichung der kommunalen Anstrengungen hohe Priorität hat, kann man auf die Zusammenarbeit mit Politik und Verwaltung zurück greifen. Es sollte aber nicht unkritisch erfolgen. Denke an deine Unabhägigkeit als Berwerter:in.
 
 ## Fokussierung
