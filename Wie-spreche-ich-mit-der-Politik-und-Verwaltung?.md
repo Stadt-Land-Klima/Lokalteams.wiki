@@ -7,7 +7,7 @@
 * Du bist unzufrieden und willst Frust loswerden
 
 ****2. Dir fehlen Informationen für die Bewertung****
-* Fragen kostet nichts, auch wenn die Veröffentlichung der kommunalen Anstrengungen hohe Priorität hat, kann man auf die Zusammenarbeit mit Politik und Verwaltung zurück greifen. Es sollte aber nicht unkritisch erfolgen. Denke an deine Unabhägigkeit als Berwerter:in.
+* Fragen kostet nichts, auch wenn die Veröffentlichung der kommunalen Anstrengungen hohe Priorität hat, kann man auf die Zusammenarbeit mit Politik und Verwaltung zurück greifen. Es sollte aber nicht unkritisch erfolgen. Denke an deine Unabhängigkeit als Bewerter:in.
 
 ## Fokussierung
 Ausgangspunkt sind deine/eure Recherchen zu den einzelnen Maßnahmen und die dazu im Backend dokumentierten Quellen.
@@ -22,11 +22,11 @@ Die für dich wichtigen Parameter solltest du als Felder hinzufügen, die unwich
 
 <img width="400" alt="grafik" src="https://github.com/user-attachments/assets/3f5e3a6e-6053-4d6a-9e2d-4e686b9474b2" />
 
-Mit beiden Dokumenten kannst du eine differenzierten Blick über den Stand in deinner Kommune geben.
+Mit beiden Dokumenten kannst du einen differenzierten Blick über den Stand in deiner Kommune geben.
 
 #### 1. Beide Dokumente bilden die fundierte Argumentation. Sie sollten immer griffbereit sein. 
 
-Um nicht in Allgemeinplätze in der Diskusssion abzugleiten, kommt es darauf an zu fokussieren. Wähle aus den Maßnahmen eine überschaubare Anzahl, die deiner Meinung nach günstige Vorraussetzungen haben in der nächsten Zeit umgesetzt zu werden. 
+Um nicht in Allgemeinplätze in der Diskussion abzugleiten, kommt es darauf an zu fokussieren. Wähle aus den Maßnahmen eine überschaubare Anzahl, die deiner Meinung nach günstige Voraussetzungen haben in der nächsten Zeit umgesetzt zu werden. 
 **Impact, politische und wirtschaftliche Umsetzbarkeit** der jeweiligen Maßnahme können dir dabei helfen.
 
 Findest du für die von dir ausgewählten Maßnahmen Unterstützer? Spreche mit anderen Initiativen und Organisationen, die einen anderen Fokus haben, aber beim Thema Klimaschutz kann keiner Nein sagen. Die Unterstützer kannst du in deiner Argumentation gut einsetzen.
@@ -36,26 +36,26 @@ Findest du für die von dir ausgewählten Maßnahmen Unterstützer? Spreche mit 
 ## Ansprechpartner:in finden
 Da du jetzt fokussiert bist, kannst du jetzt für die ausgewählten Maßnahmen den/die richtige/n Ansprechpartner:in suchen.
 * ist die Maßnahme schon beschlossen, aber die Umsetzung fehlt oder ist verzögert, musss du mit der Verwaltung sprechen. Der Bürgermeister ist der Chef der Verwaltung. Wer für dein Anliegen direkt zuständig ist, erfährst du aus den Organigramm deiner Kommune.
-* ist die Maßnahme noch nicht beschlossen, braucht es eine politische Entscheidung. Du musss an die Politik, also mit denpoltischen Parteien und deren Abgeordneten/Gemeindevertreter:innen sprechen. Diese haben es in der Hand in dden poltischen Entscheidungsprozess über Gemeindevertrtreterversammlung o. ä. einzubringen. Sollte es da keine Mögliichkeit geben, ist eine Aufnahme in das Partei-/Wahlprogramm anzustreben.
+* ist die Maßnahme noch nicht beschlossen, braucht es eine politische Entscheidung. Du muss an die Politik, also mit den politischen Parteien und deren Abgeordneten/Gemeindevertreter:innen sprechen. Diese haben es in der Hand in den politischen Entscheidungsprozess über Gemeindevertreterversammlung o. ä. einzubringen. Sollte es da keine Möglichkeit geben, ist eine Aufnahme in das Partei-/Wahlprogramm anzustreben.
 
 ## Fakten aufarbeiten
 Durch die Bewertung der Maßnahmen hast du eine gute Diskussionsbasis. Besser ist es, wenn du gleich Vorschläge für Verbesserungen in das Gespräch einbringen kannst.
 
 #### 3. Formuliere ein positives Ziel
-Ermittle konkrete Umsetzung- und Verbesserungsvorschläge mit denen du auch das Gespräch eröffenen kannst. Formuliere damit dein Hauptanliegen, dein Ziel für das Gespräch.
+Ermittle konkrete Umsetzung- und Verbesserungsvorschläge mit denen du auch das Gespräch eröffnen kannst. Formuliere damit dein Hauptanliegen, dein Ziel für das Gespräch.
 
 Damit zeigst du deine **Bereitschaft zur konstruktiven Problemlösung** und vielleicht bietest du auch eine **konkrete Mitarbeit** an.
 
 
 
-Beim Kartenspiel würde man sagen, dass sind deine Trümpfe, die unbedingt stechen.
+Beim Kartenspiel würde man sagen, das sind deine Trümpfe, die unbedingt stechen.
 
 ## Argumente und Gegenargumente
-Werde dich deiner Argumente bewusst. Notiere die postiven Argumente, auch solche die nur auf den zweiten Blick sichtbar sind. Zum Beispiel ist Fahrradfahren nicht nur gut für den Klimaschutz, sondern ist auch gesund, macht mehr Spaß als im Stau zu stehen …
+Werde dich deiner Argumente bewusst. Notiere die positiven Argumente, auch solche die nur auf den zweiten Blick sichtbar sind. Zum Beispiel ist _Fahrradfahren nicht nur gut für den Klimaschutz, sondern ist auch gesund, macht mehr Spaß als im Stau zu stehen …_
 
 Setze dich auch mit den Gegenargumenten im Vorfeld auseinander.
-Erkenne Totschlagargumente, »Das haben wir noch nie gemacht«, »Das funktioniert sowieso nicht.«, »Wer soll das bezahlen?« … 
-Diese musss man zurückweisen. Am besten mit einer Gegenfrage, die die eigentliche Frage aufnimmt, »Warum haben wir das noch nicht gemacht?«, »Wer sagt uns, dass es nicht funktioniert?«, »Was meinen Sie, wer es bezahlen kann?« …
+Erkenne Totschlagargumente, _»Das haben wir noch nie gemacht«, »Das funktioniert sowieso nicht.«, »Wer soll das bezahlen?« …_ 
+Diese muss du strikt zurückweisen. Am besten mit einer Gegenfrage, die die eigentliche Frage aufnimmt, _**»Warum haben wir das noch nicht gemacht?«, »Wer sagt uns, dass es nicht funktioniert?«, »Was meinen Sie, wer es bezahlen kann?«** …_
 Dabei sollte man aber immer freundlich bleiben.
 
 Auf andere inhaltliche Gegenargumente solltest du vorbereitet sein. Das gibt Sicherheit im Gespräch. Versuche immer auf der fachlichen Ebene zu argumentieren.
@@ -89,22 +89,22 @@ So ist es aber nicht. Du begegnest Menschen, die dich nicht fressen.
 Du hat ein Gesprächstermin bekommen, also gibt es ein Interesse dir zuzuhören.
 
 Weiterhin bist du besser vorbereitet als dein Gegenüber. Du hast 
-* dein Ziel/Hauptanligen klar vor Augen
+* dein Ziel/Hauptanliegen klar vor Augen
 * deine Unterlagen parat
 * du hast deine Fragen vor dir liegen
 * du kennst deine Argumente
 * du kennst Gegenargumente
 * du machst dir Notizen
-* du beherrscht die Fragetechnik
+* du beherrschst die Fragetechnik
 
-und besonder wichtig
+und besonders wichtig
 * **du bleibst immer freundlich, zuvorkommend, zugänglich und sachlich.**
 
 ### Einschub Fragetechnik
 Wenn du einige Punkte in der [[Fragetechnik]] beherrschst, kannst du eine gewisse Führung im Gespräch übernehmen
 
 ### Klare Gesprächsziele
-Diese Punkte sollten am Ende des Gespräch geklärt sein:
+Diese Punkte sollten am Ende des Gesprächs geklärt sein:
 #### 1. konkrete Antwort auf den Hauptanliegen
 
 Vergewissere dich durch Nachfragen, ob du die Antwort auch richtig verstanden hast, ob du es so in deinen Notizen festhalten kannst.
@@ -114,9 +114,9 @@ Versehe die Aufgaben mit konkreten Zielen und vereinbare Termine für deren Erf�
 
 #### 3. vereinbare einen Folgetermin, um z. B. die Ergebnisse zu evaluieren
 
-#### 4. Frage nach Herausfordeungen, die du nicht auf deiner Agenda hast, aber wo du deinen Gesprächspartner unterstützen kannst.
+#### 4. Frage nach Herausforderungen, die du nicht auf deiner Agenda hast, aber wo du deinen Gesprächspartner unterstützen kannst.
 
-Hier gilt das Motto: Hilfs du mir, so helfe ich dir. Du zeigst, dass du auch Interesse an deinem Gegenüber hast.
+Hier gilt das Motto: Hilfst du mir, so helfe ich dir. Du zeigst, dass du auch Interesse an deinem Gegenüber hast.
 
 ## Nachbereitung
 Das Gespräch ist gelaufen. Ob gut, d.h. in deinem Interesse oder auch nicht, bereite es nach.
