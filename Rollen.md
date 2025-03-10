@@ -36,7 +36,10 @@ men.
 10. Die noch nicht-besetzten Rollen könnt ihr nun aktiv nach außen bewerben, in einer Mitmachbörse und in den offenen AG Kommunikations-Channel, um neue Menschen integrieren zu können (siehe „[[Onboarding]]“)
 
 **Quellen**:
-Der CoC der Creatives FF orientiert sich an dem SOS-Handbuch von XR Website: https://wiki.extinctionrebellion.de/books/sos-handbuch
+
+Die Rollenbeschreibung orientiert sich an dem 
+
+SOS-Handbuch von XR Website: https://wiki.extinctionrebellion.de/books/sos-handbuch
 
 XR-SOS-Handbuch (als PDF) https://www.dropbox.com/scl/fi/ve8jegzspl7fwplcaew81/2019-XR-SOS-Handbuch-20190801_4.pdf?l=0&rlkey=53ldz1sckrrdge-
 0tuaadln90d
