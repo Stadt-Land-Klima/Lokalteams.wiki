@@ -3,6 +3,7 @@
 
 
 **1. [[Mitmachen bei Stadt.Land.Klima!]]**
+
 **1. [[Was ist ein Lokalteam?]]**
 * [Was ist eine Community](Community)
 * [Organisation](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Was-ist-ein-Lokalteam%3F#organisation)
