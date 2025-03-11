@@ -11,9 +11,9 @@ Im konkreten Fall kann die Mitarbeit der Klimamanagerin, des Klimamanagers einen
 ## Organisation
 Für die **rechtliche Organisation**, Verein oder ähnliches, gibt es keine Vorgaben. 
 
-Für die **interne Organisation** gibt es ebenfalls keine. 
+Für die **interne Organisation**: Viele lokalteams haben bereits bewährte Strukturen und Abläufe aus vorherigem Aktivismus - für Teams, die noch keine eingespielten Abläufe haben, schlagen wir einen ahierarchischen Gruppenaufbau vor. 
 
-Wir schlagen einen ahierarchische Gruppenaufbau vor. Dabei übernehmen Personen [[Rollen]]. Diesen [[Rollen]] werden Aufgaben und Verantwortung, sogenannte Mandate, zugeordnet.
+Dabei übernehmen Personen [[Rollen]]. Diesen [[Rollen]] werden Aufgaben und Verantwortung, sogenannte Mandate, zugeordnet.
 
 Eine wichtige Rolle ist das **verwalten/administrieren des Backend** von Stadt.Land.Klima! Damit werden z. B. Zugänge für die Mitarbeit an der Bewertung der Kommune vergeben.
 
