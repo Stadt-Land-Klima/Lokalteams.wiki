@@ -12,7 +12,7 @@
 ## Fokussierung
 Ausgangspunkt sind deine/eure Recherchen zu den einzelnen Maßnahmen und die dazu im Backend dokumentierten Quellen.
 
-Du kannst deine Kommune auch anzeigen lassen, obwohl sie noch nicht veröffentlicht ist. (Backend/Kommune -> Vorschau oder über den Link: https://www.stadt-land-klima.de/municipalities/_"deine_stadt"_)
+Du kannst deine Kommune auch anzeigen lassen, obwohl sie noch nicht veröffentlicht ist. (Backend/Kommune -> Vorschau oder über den Link: https://www.stadt-land-klima.de/municipalities/deine_kommune)
 
 <img width="400" alt="grafik" src="https://github.com/user-attachments/assets/3ef66a36-5ea1-4600-9f4f-00c24e40b9b9" />
 
