@@ -21,6 +21,10 @@ Auch kannst du den alternativen [Ecosia Browser](https://www.ecosia.org/) nutzen
 * In Zusammenarbeit mit anderen Initiativen, z.B. dem Radentscheid Lüneburg, ADFC Lüneburg, etc.
 * Durch Anfragen an Unternehmen und deren Verbände
 
+Nutze  überregionale Ressourcen wie die Agentur für kommunalen Klimaschutz am Deutschen Institut für Urbanistik (Difu). Diese bietet Beratung und Informationen zu Klimaschutzmaßnahmen auf kommunaler Ebene, https://difu.de/projekte/agentur-fuer-kommunalen-klimaschutz:
+* Klimaschutzkonzept der Kommune
+* Veranstaltungen vom Fachbereich Klimaschutz 
+
 ## Recherche-Strategie
 Es gibt verschiedene Vorgehensweise bei der Recherche:
 * In der Gruppe: Man trifft sich und recherchiert gemeinsam Maßnahme für Maßnahme. Nach jeder Maßnahmenrecherche bewertet man den erreichten Stand.
