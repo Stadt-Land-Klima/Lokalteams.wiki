@@ -31,7 +31,7 @@ In deiner Kurzvorstellung des Lokalteams sind alle wesentlichen Informationen en
 * Was machst du, das Lokalteam?
 * Wie lange machst du/ihr das schon?
 
-Wenn es bei der Bewerbung um finanzielle Unterstützung geht, kommen noch folgende Punkte dazu:
+Wenn es bei der Bewerbung um finanzielle Unterstützung ([[Förderung]]) geht, kommen noch folgende Punkte dazu:
 * Warum kannst du oder könnt ihr es? Welche Expertise liegt vor?
 * Warum brauchen wir Unterstützung/Geld?
    * Was hast du, was habt ihr vor? Um welches Projekt geht es?
