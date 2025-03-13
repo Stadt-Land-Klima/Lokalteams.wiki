@@ -13,3 +13,17 @@ Beispiel: **»Glück auf! Wir sind die Zwickauer Klimachecker! Wir bringen den K
 Eine eigenes Logo würde die Sichtbarkeit deines Lokalteam sicher stärken. Eine professionelle Logo-Entwicklung ist eine aufwendige und damit kostenspielige Angelegenheit. Du kannst zum Beispiel bei den [Creatives For Future](https://creativesforfuture.de/) eine Unterstützungsanfrage stellen. Sie unterstützen die Klimabewegung im Bereich Design und Marketing.
 
 Weiterhin kannst du das Stadt.Land.Klima!-Logo für dein Lokalteam personalisieren.
+
+## Kurzvorstellung
+
+## Elevatorpitch
+
+## Informationsmaterial
+
+Einen kleine Flyer mit Informationen über eure Arbeit und Aufbau eures Lokalteams (Imageflyer) schadet nie. Denkt dabei an die zur Verfügung stehenden Ressourcen (Budget) und die durch den Druck benötigten (Ressourcen (Papier, Druckfarbe, Lieferung, evtl. Verteilung).
+Druck nur so viel und so umfangreich, wie absolut notwendig.
+
+Das trifft natürlich auch auf das zentrale Informationsmaterial der SLK!-Lokalteams zu:
+* **Spinnendiagramm** mit der visuellen Darstellung und
+* **Tabelle** mit den Zahlen der Bewertung 
+des aktuellen Stands der Kommune bei der Umsetzung der Klimaschutzmaßnahmen.
