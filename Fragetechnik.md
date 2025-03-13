@@ -1,4 +1,4 @@
-Wer fragt, der führt. Dabei meint führen nicht, den Anderen dominieren.
+Wer fragt, der führt. Dabei meint führen nicht, den anderen dominieren.
 
 Sondern, wer fragt, schafft Vertrauen und baut Spannungen ab. Die/der Fragende ist ein angenehmere:r Gesprächspartner:in als jemand, der nur redet, denn sie/er vermittelt seinen Gesprächspartner:innen, dass ihre Antworten interessant und wichtig sind.
 
