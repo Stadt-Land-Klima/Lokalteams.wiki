@@ -24,6 +24,19 @@ Hier siehst du einige Möglichkeiten:
 Siehe auch die Hinweise zum [Corporate Design](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Marketing#corporate-design).
 
 ## Kurzvorstellung
+Die Kurzvorstellung brauchst du in verschiedenen Klimalebenslagen. Ob es bei einer Vorstellung bei einem Fördergeber, bei der Bewerbung um einen Raum oder im Gespräch mit Unbekannten ist.
+
+In deiner Kurzvorstellung des Lokalteams sind alle wesentlichen Informationen enthalten:
+* Wer bist du? Stellst du das Lokaltem vor: Wer seid ihr?
+* Was machst du, das Lokalteam?
+* Wie lange machst du/ihr das schon?
+
+Wenn es bei der Bewerbung um finanzielle Unterstützung geht, kommen noch folgende Punkte dazu:
+* Warum kannst du oder könnt ihr es? Welche Expertise liegt vor?
+* Warum brauchen wir Unterstützung/Geld?
+   * Was hast du, was habt ihr vor? Um welches Projekt geht es?
+   * Welche Wirkung wird erreicht?
+   * Welche Höhe und Dauer der Unterstützung strebst du, strebt ihr an?
 
 ## Elevatorpitch
 
