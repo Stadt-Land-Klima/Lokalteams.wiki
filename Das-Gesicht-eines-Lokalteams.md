@@ -25,5 +25,13 @@ Druck nur so viel und so umfangreich, wie absolut notwendig.
 
 Das trifft natürlich auch auf das zentrale Informationsmaterial der SLK!-Lokalteams zu:
 * **Spinnendiagramm** mit der visuellen Darstellung und
-* **Tabelle** mit den Zahlen der Bewertung 
+* **Maßnahmenlist**, die Tabelle mit den Zahlen der Bewertung 
 des aktuellen Stands der Kommune bei der Umsetzung der Klimaschutzmaßnahmen.
+
+Beispiel Spinnendiagramm als Poster und Maßnahmenliste als Tabelle:
+
+<img width="400" alt="grafik" src="https://github.com/user-attachments/assets/c4f6abed-6e40-4c51-95fb-d9ca0f1a85dd" />
+<img width="400" alt="grafik" src="https://github.com/user-attachments/assets/8607f86b-63c5-4146-85a4-6035e1f0b5dc" /> 
+
+
+
