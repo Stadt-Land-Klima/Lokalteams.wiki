@@ -9,7 +9,7 @@ Eine Mitarbeit von Personen aus Politik und Verwaltung ist durchaus möglich. Da
 Im konkreten Fall kann die Mitarbeit der Klimamanagerin, des Klimamanagers einen wertvollen Beitrag für die Arbeit des Lokalteams leisten und gleichzeitig die Arbeit der Klimamanagerin, des Klimamanagers unterstützen.
 
 ## Organisation
-Für die **rechtliche Organisation**, Verein oder ähnliches, gibt es keine Vorgaben. 
+Für die **rechtliche Organisation** eines Lokalteams, Verein oder ähnliches, gibt es keine Vorgaben. 
 
 Für die **interne Organisation**: Viele lokalteams haben bereits bewährte Strukturen und Abläufe aus vorherigem Aktivismus - für Teams, die noch keine eingespielten Abläufe haben, schlagen wir einen ahierarchischen Gruppenaufbau vor. 
 
