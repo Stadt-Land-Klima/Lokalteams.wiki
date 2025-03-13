@@ -22,8 +22,10 @@ Weitere bedeutende Rollen sind die Kommunikation nach Innen und Außen. Die **in
 Die Rollen sind an das SLK!-Team zu spiegeln, damit eine ungestörte Kommunikation möglich ist. Im Gegenzug verpflichtet sich das SLK!-Team die Lokalteams über die Entwicklung bei Stadt.Land.Klima! auf den laufenden zu halten und bei der Weiterentwicklung der Maßnahmen und der APP die Lokalteams zur Mitarbeit einzuladen. Weitere Pflichten des Lokalteams gegenüber dem SLK!-Team gibt es nicht. 
 
 ### Zusammenarbeit mit vorhandenen lokalen (Klima-)Gruppen, Initiativen, Vereinen
-Lokalteams sind aufgerufen in Netzwerken und aus bestehenden Organisationen heraus zu agieren. Ein autarkes Arbeiten, unabhängig von anderen Gruppen oder Organisationen, ist nicht anzustreben.
-Eine Stadt.Land.Klima!-Initiative oder -Projektgruppe innerhalb einer Fußballmannschaft, einer sozialen Einrichtung, einer Schulklasse, sind denk- und wünschenswert.
+Lokalteams sind aufgerufen, in Netzwerken und aus bestehenden Organisationen heraus zu agieren. Ein autarkes Arbeiten, unabhängig von anderen Gruppen oder Organisationen, ist nicht anzustreben.
+Eine Stadt.Land.Klima!-Initiative oder -Projektgruppe innerhalb einer Fußballmannschaft, einer sozialen Einrichtung, einer Schulklasse, sind denk- und wünschenswert. 
+
+Weitere Tipps zum [[Aufbau eines Lokalteams/Community]]
 
 ## Rechtliches
 Die Lokalteams sind kein Bestandteil des Trägerverein Stadt.Land.Klima! e. V. Die Lokalteams agieren selbstständig.
