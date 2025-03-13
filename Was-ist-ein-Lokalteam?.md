@@ -33,7 +33,7 @@ Die Lokalteams sind kein Bestandteil des Trägerverein Stadt.Land.Klima! e. V. D
 ## Weiterführende Links
 [[Aufbau eines Lokalteams/Community]]
 
-[[Elevatorpitch/Kurzvorstellung]]
+[[Das Gesicht eines Lokalteams]]
 
 
 
