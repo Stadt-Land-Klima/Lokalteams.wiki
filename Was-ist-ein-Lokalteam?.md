@@ -30,11 +30,12 @@ Weitere Tipps zum [[Aufbau eines Lokalteams/Community]]
 ## Rechtliches
 Die Lokalteams sind kein Bestandteil des Trägerverein Stadt.Land.Klima! e. V. Die Lokalteams agieren selbstständig.
 
-## Elevatorpitch/Kurzvorstellung
-Jedes Lokalteam sollte sich einen für die Außen- und  einen Namen, eine Bezeichnung geben. Weiterhin sollte eine kurze Beschreibung der Gruppe und ihr Anliegen formuliert werden.
+## Weiterführende Links
+[[Aufbau eines Lokalteams/Community]]
 
-Beispiel: **»Glück auf! Wir sind die Zwickauer Klimachecker! Wir bringen den Klimaschutz in Zwickau auf Vordermann.«**
+[[Elevatorpitch/Kurzvorstellung]]
 
-Nutzt lokale Besonderheiten, um die Verbindung mit der Heimat und den Mitbürger:innen zum Ausdruck zu bringen.
+
+
 
 
