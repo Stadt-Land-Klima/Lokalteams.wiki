@@ -34,4 +34,9 @@ Beispiel Spinnendiagramm als Poster und Maßnahmenliste als Tabelle:
 <img width="400" alt="grafik" src="https://github.com/user-attachments/assets/8607f86b-63c5-4146-85a4-6035e1f0b5dc" /> 
 
 
+## Weiterführende Links
+[[Wie spreche ich mit der Politik und Verwaltung?]]
 
+[[Marketing]]
+
+[[Was ist ein Lokalteam?]]
