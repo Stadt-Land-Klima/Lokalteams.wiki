@@ -4,7 +4,7 @@
 * Du möchtest die Ergebnisse vorstellen
 * Du hast Maßnahmen entdeckt, die in deiner Kommune noch nicht zufriedenstellend angegangen sind
 * Du hast Vorschläge, wie Maßnahmen besser, schneller, effektiver … umgesetzt werden können
-* Du bist unzufrieden und willst Frust loswerden
+* Du bist unzufrieden und willst Frust loswerden (das ist keine gute Strategie für konstruktive Gespräche)
 
 ****2. Dir fehlen Informationen für die Bewertung****
 * Fragen kostet nichts, auch wenn die Veröffentlichung der kommunalen Anstrengungen hohe Priorität hat, kann man auf die Zusammenarbeit mit Politik und Verwaltung zurück greifen. Es sollte aber nicht unkritisch erfolgen. Denke an deine Unabhängigkeit als Bewerter:in.
@@ -51,7 +51,7 @@ Damit zeigst du deine **Bereitschaft zur konstruktiven Problemlösung** und viel
 Beim Kartenspiel würde man sagen, das sind deine Trümpfe, die unbedingt stechen.
 
 ## Argumente und Gegenargumente
-Werde dich deiner Argumente bewusst. Notiere die positiven Argumente, auch solche die nur auf den zweiten Blick sichtbar sind. Zum Beispiel ist _Fahrradfahren nicht nur gut für den Klimaschutz, sondern ist auch gesund, macht mehr Spaß als im Stau zu stehen …_
+Werde dich deiner Trümpfe bewusst. Notiere neben positiven Argumenten auch solche die nur auf den zweiten Blick sichtbar werden. Zum Beispiel ist _Fahrradfahren nicht nur gut für den Klimaschutz, sondern ist auch gesund, macht mehr Spaß als im Stau zu stehen …_
 
 Setze dich auch mit den Gegenargumenten im Vorfeld auseinander.
 Erkenne Totschlagargumente, _»Das haben wir noch nie gemacht«, »Das funktioniert sowieso nicht.«, »Wer soll das bezahlen?« …_ 
