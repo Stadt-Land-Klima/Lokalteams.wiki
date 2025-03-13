@@ -38,6 +38,8 @@ Wenn es bei der Bewerbung um finanzielle Unterstützung ([[Förderung]]) geht, k
    * Welche Wirkung wird erreicht?
    * Welche Höhe und Dauer der Unterstützung strebst du, strebt ihr an?
 
+Siehe auch [Fördergespräch](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/F%C3%B6rderung#f%C3%B6rdergespr%C3%A4ch)
+
 ## Elevatorpitch
 
 ## Informationsmaterial
