@@ -62,5 +62,6 @@ Neben vielen Unterstützungsangeboten, bieten sie auch den Empfang von Geld-, Kr
 Du bist mit deiner [Kurzvorstellung](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Das-Gesicht-eines-Lokalteams#kurzvorstellung) schon gut auf ein direktes Gespräch vorbereitet. Bitte schicke keine E-Mails, sondern greife zum Telefon.
 
 Im Gespräch bist du kein Bittsteller, sondern du hilfst der Stiftung dabei ihre Siftungsaufgabe zu erfüllen.
+Einblick in den modernen Förderprozess gibt die Initiative [weniger ist mehr](https://www.weniger-ist-mehr.org/). [Download der Broschüre](https://arcanum-stiftung.ch/wp-content/uploads/2015/05/Weniger-ist-mehr.pdf)
 
 ## Wie geht es weiter?
