@@ -46,6 +46,6 @@ Beispiel Spinnendiagramm als Poster und Maßnahmenliste als Tabelle:
 ## Weiterführende Links
 [[Wie spreche ich mit der Politik und Verwaltung?]]
 
-[[Marketing]]
+[[Marketing]] | [Corporate Design](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Marketing#corporate-design)
 
 [[Was ist ein Lokalteam?]]
