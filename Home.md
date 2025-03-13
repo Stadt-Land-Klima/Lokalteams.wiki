@@ -12,7 +12,7 @@
    * [Elevatorpitch/Kurzvorstellung](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Was-ist-ein-Lokalteam%3F#elevatorpitchkurzvorstellung)
 
 **4. [[Wie gründet man ein Lokalteam?]]**
-* Ich bin allein, was kann ich tun?
+* [[Aufbau eines Lokalteams einer Community]]
 
 **5. [[Das Gesicht eines Lokalteams]]**
 
