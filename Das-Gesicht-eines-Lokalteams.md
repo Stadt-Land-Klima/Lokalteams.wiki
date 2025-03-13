@@ -14,6 +14,12 @@ Eine eigenes Logo würde die Sichtbarkeit deines Lokalteam sicher stärken. Eine
 
 Weiterhin kannst du das Stadt.Land.Klima!-Logo für dein Lokalteam personalisieren.
 
+Hier siehst du einige Möglichkeiten.
+![Stadt-Land-Klima-Logo-imKreis-Bsp_Lokalteams_1](https://github.com/user-attachments/assets/d7288f71-b775-4bdb-95af-2c26c1131088)
+
+
+
+
 ## Kurzvorstellung
 
 ## Elevatorpitch
