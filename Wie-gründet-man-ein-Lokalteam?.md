@@ -31,9 +31,13 @@ Oder du schreibst schon ein vorläufiges [Kurzporträt](https://github.com/Stadt
 3. Die Kür ist es, selbst bei der Umsetzung von Maßnahmen mitzuwirken.
 
 ### 3. Zusammenarbeit
-Eine reibungslose Zusammenarbeit muss organisiert werden, d. h.
+Eine reibungslose Zusammenarbeit muss organisiert werden.
+* Wo und wann findet der Austausch statt?
+* Gibt es einen „Chef“ oder arbeitet ihr ohne Hirarchie zusammen? ([[Was ist ein Lokalteam?]]
+* Welche Kommunikationskanäle, [Mastodon](https://joinmastodon.org/de), Signal, Telegram, WhatsApp nutzt ihr? 
+* Welchen zeitlicher Abllauf ist geplant?
 
-## Aufbau einer Community mittels Crowdfunding
+### Aufbau einer Community mittels Crowdfunding
 Das Crowdfunding kann verschiedene Ausrichtung haben. Für Lokalteam sind zwei von Relevanz:
 1. donation-based
 2. reward-based
