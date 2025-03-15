@@ -4,7 +4,7 @@ Zitat Handbuch zum Handeln Radikale Töchter- angefragt
 
 Für die Gründung eines Lokalteams braucht es engagierte Leute aus der [[Community]] und einen Plan. Dabei ist gründen nicht das richtige Wort. Vllt. ist ein Lokalteam bilden, einrichten, als Lokalteam zusammenfinden weitaus treffender. Denn es muss kein [Verein](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Was-ist-ein-Lokalteam%3F#organisation) oder ähnliches gegründet werden.
 
-## Die Schritte zum Lokalteam
+## Die Strategie im Überblick
 1. Ziele und Aufgaben bestimmen
 2. Ziele und Aufgaben veröffentlichen
 3. Suche nach Aktivisti und Unterstützer:innen
