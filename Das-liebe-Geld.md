@@ -1,4 +1,4 @@
 In diesem Abschnitt:
 * [[Förderung]]
-* [[Crowdfonding zur Projektfinanzierung]]
+* [[Crowdfounding‐Plattformen]]
 * [[Budget verwalten]] Einnahme-Ausgabe-Überschussrechnung
