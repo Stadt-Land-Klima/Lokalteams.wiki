@@ -68,7 +68,7 @@ Das Internet wird dafür das bevorzugte Medium sein. In kleinen Kommunen können
 ### 4. Veröffentlichen im Internet
 Auf einer Website richtet man eine **Landing-Page** ein, eine Seite auf die direkt verwiesen/verlinkt werden kann. 
 
-Da eine eigene Website in der ersten Zeit meist nicht machbar ist, kannnst du einen Service nutzen: [[Crowdfounding-Plattformen]].
+Da eine eigene Website in der ersten Zeit meist nicht machbar ist, kannnst du einen Service nutzen: [[Crowdfounding‐Plattformen]].
 
 Direkt Geldspenden zu sammeln, stellt auch bei der eigenen Website eine große Hürde dar. Gemeinnützige Organisationen haben eigene Konten und können darüber direkt Geldspenden annehmen. Als Initiative hast du diese Möglichkeiten nicht. [[Crowdfounding-Plattformen]] sind dazu gemacht auch für Privatpersonen und private Initiativen Geldspenden einzunehmen. (Private eingenommene Geldspenden sind in deiner Steuererklärung zu deklarieren.)
 
@@ -79,7 +79,7 @@ Inhaltlich bringst du folgende Punkte unter:
 
 und den Call to Action
 * Möglichkeit der Kontaktaufnahme
-* Termine eines Treffens (Onboarding) mit Anmeldung
+* Termine eines Treffens (Kick-off/Onboarding) mit Anmeldung
 * Vernetzung über SoMe-Plattformen (LinkedIn, Instagram …)
 
 als Zusatzangebot
@@ -99,7 +99,7 @@ Während auf einem Aufkleber oder Aushang nur wenige Informationen, wie Headline
 * Aufgaben und
 * Zusammenarbeit
 * Möglichkeit der Kontaktaufnahme
-* Termine eines Treffens (Onboarding) mit Anmeldung
+* Termine eines Treffens (Kick-off/Onboarding) mit Anmeldung
 * wenn vorhanden: Link zur Landing-Page über QR-Code
 
 ## Mitstreiter:innen und Unterstützer:innen suchen und binden
@@ -117,7 +117,8 @@ Denke daran, dein Projekt braucht beide, Mitstreiter:innen genauso wie Unterstü
 **Lade Interessenten zu einem Kick-off oder Onboarding ein.**
 
 _Hinweis 1: Die Auswahl der Möglichkeiten hängt sehr stark von der Größe deiner Kommune ab. In der Anonymität einer Großstadt ist es eher schwieriger, die gesamte Bevölkerung direkt anzusprechen, als in einer kleinen Kommune._
-_Hinweis 2: Crowdfounding-Plattformen unterstützen deine Suche nur bedingt. Geschätzte 8 % der Unterstützer kommen direkt über die Plattform.
+
+_Hinweis 2: Crowdfounding-Plattformen unterstützen deine Suche nur bedingt. Geschätzte 8 % der Unterstützer kommen direkt über die Plattform._
 
 * Suche Kontakt zu Initiativen oder Vereinen in deiner Kommunne<br>
    Besuche die Treffen, stelle dein Anliegen vor und lote aus, welche Unterstützung du erhalten kannst. 
@@ -154,9 +155,21 @@ Du hast über einen gewissen Zeitraum für dein Lokalteam geworben und eine gute
 
 Nachdem der Kick-off erfolgreich war (im Minimum bist du nicht mehr allein), ist dir die Gründung des Lokalteams deiner Kommune erfolgreich gelungen.
 
-### 8. Onboarding
+Und das sind die nächsten Aufgaben:
+
+[[Onboarding]]
 Ein Lokalteam unterliegt immer Veränderungen. Menschen gehen ab, Aufgaben kommen hinzu …
 
 Ein regelmäßiges Onboarding, wo neuen Intressierten das Projekt und das Lokalteam vorgestellt werden, sollte zum festen Bestandteil der Arbeit des Lokalteams gehören.
 
 Bei den Onboardings können nicht nur neue Aktive, sondern auch Unterstützer:innen gewonnen werden.
+
+[[Das liebe Geld]]
+
+[[Hinweise zur Recherche]]
+
+[[Hinweise zur Bewertung]]
+
+[[Wie spreche ich mit der Politik und Verwaltung?]]
+
+[[Wie arbeite man mit der Presse?]]
