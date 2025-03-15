@@ -21,14 +21,14 @@ Das heißt, wenn du ein Lokaltem gründest, baust du eine Community auf. Dabei g
 Mit deinem Engagement bei [Stadt.Land.Klima!](https://www.stadt-land-klima.de) erweiterst du auch dein Netzwerk. Du kommst mit Lokalteams anderer Kommunen in Kontakt und erhältst [[Unterstützung durch das SLK!-Team]].
 
 ## Die Strategie im Überblick
-1. Ziele und Aufgaben bestimmen
+1. [[Ziele und Aufgaben bestimmen]]
 2. Ziele und Aufgaben veröffentlichen
 3. Suche nach Aktivisti und Unterstützer:innen
 4. Zusammen starten
 
-**Hier findest du die Schritte, wie du den Prozess des Zusammenfindens organisieren kannst.**
+**Im folgenden beschreiben wir die Schritte, wie du den Prozess des Zusammenfindens im Detail organisieren kannst.**
 
-## x-Schritte zu einem SLK!-Lokalteam
+## Ziele und Aufgaben bestimmen
 
 ### 1. Vision und Mission
 Du willst den Klimaschutz in deiner Kommune vorantreibem und bist begeistert von den neuen Möglichkeiten die sich durch [Stadt.Land.Klima!](https://www.stadt-land-klima.de) ergeben. 
