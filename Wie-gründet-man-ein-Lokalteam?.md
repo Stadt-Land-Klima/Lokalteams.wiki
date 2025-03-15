@@ -55,6 +55,8 @@ Eine reibungslose Zusammenarbeit muss organisiert werden.
 * Welche Kommunikationskanäle, [Mastodon](https://joinmastodon.org/de), Signal, Telegram, WhatsApp nutzt ihr? 
 * Welchen zeitlicher Abllauf ist geplant? Wie hoch ist der zeitliche Aufwand?
 
+## Ziele und Aufgaben veröffentlichen
+
 ## Mitstreiter:innen und Unterstützer:innen suchen und binden
 
 Indem du mit den ersten drei Schritten dein Vorhaben skizziert hast, kannst du jetzt beginnen dir Mitstreiter:innen und Unterstützer:innen für das Lokalteam zu suchen.
