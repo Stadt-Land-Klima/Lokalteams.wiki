@@ -27,7 +27,7 @@ Mit deinem Engagement bei [Stadt.Land.Klima!](https://www.stadt-land-klima.de) e
 4. [Zusammen starten](#Zusammen-starten)
 
 
-**Im folgenden beschreiben wir die Schritte, wie du den Prozess des Zusammenfindens im Detail organisieren kannst.**
+**Im folgenden beschreiben wir die sieben Schritte, wie du den Prozess des Zusammenfindens im Detail organisieren kannst.**
 
 ## Ziele und Aufgaben bestimmen
 
