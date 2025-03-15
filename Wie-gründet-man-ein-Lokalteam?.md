@@ -65,12 +65,12 @@ Indem du mit den ersten drei Schritten dein Vorhaben skizziert hast, kannst du j
 
 Das Internet wird dafür das bevorzugte Medium sein. In kleinen Kommunen können Handzettel/Flyer oder Aushänge genauso ein probates Mittel sein. Dabei unterstützen sie dich im direkten persönlichen Kontakt.
 
-### * Veröffentlichen im Internet
-Auf einer Website richtet man eine **Landing-Page** ein. Eine Seite auf die direkt verwiesen werden kann. Beim Start eines Lokalteams biete sich die Home-Seite dazu an.
-Da eine eigene Website in der ersten Zeit meist nicht möglich ist, kannnst du einen Service nutzen: [[Crowdfounding-Plattformen]].
+### 4. Veröffentlichen im Internet
+Auf einer Website richtet man eine **Landing-Page** ein, eine Seite auf die direkt verwiesen/verlinkt werden kann. 
+
+Da eine eigene Website in der ersten Zeit meist nicht machbar ist, kannnst du einen Service nutzen: [[Crowdfounding-Plattformen]].
 
 Direkt Geldspenden zu sammeln, stellt auch bei der eigenen Website eine große Hürde dar. Gemeinnützige Organisationen haben eigene Konten und können darüber direkt Geldspenden annehmen. Als Initiative hast du diese Möglichkeiten nicht. [[Crowdfounding-Plattformen]] sind dazu gemacht auch für Privatpersonen und private Initiativen Geldspenden einzunehmen. (Private eingenommene Geldspenden sind in deiner Steuererklärung zu deklarieren.)
-
 
 Inhaltlich bringst du folgende Punkte unter:
 * Vision und Mission
@@ -86,26 +86,77 @@ als Zusatzangebot
 
 * Download der Kurzbeschreibung als PDF 
 
+Die meisten [[Crowdfounding-Plattformen]] bieten dir einen geführten Prozess und Unterstützung bei der Umsetzung an. Meist genügt eine E-Mail-Adresse für die Nutzung.
 
+### 5. Veröffentlichen ohne Internet
+Handzettel/Flyer, Aufkleber oder Aushänge (Drucksachen) können auch ihre Wirkung entfalten. Ihr Einsatz kann vom Auslegen im Gemeindebüro, verteilen bei Straßen- oder Haustürgesprächen, bis zur Wildplakatierung. (Achtung: Wildplakatierung kann negativ konotiert sein!)
 
-#### * Crowdfunding ohne Internet
+Drucksachen können auch als lohnenswerte und sinnvolle Erweiterung der Veröffentlichung im Internet eingesetzt werden. Wichtig ist, dass es leicht möglich ist von der Drucksache zur Landing-Page zu gelangen. Mittel dominant platziertem QR-Code gelingt das in den meisten Fällen.
 
+Während auf einem Aufkleber oder Aushang nur wenige Informationen, wie Headline und Kontaktmöglichkeiten, können auf dem Handzettel/Flyer mehr untergebracht werden:
+
+* Vision und Mission
+* Aufgaben und
+* Zusammenarbeit
+* Möglichkeit der Kontaktaufnahme
+* Termine eines Treffens (Onboarding) mit Anmeldung
+* wenn vorhanden: Link zur Landing-Page über QR-Code
 
 ## Mitstreiter:innen und Unterstützer:innen suchen und binden
 
-Indem du mit den ersten drei Schritten dein Vorhaben skizziert hast, kannst du jetzt beginnen dir Mitstreiter:innen und Unterstützer:innen für das Lokalteam zu suchen.
+Nachdem du dein Vorhaben veröffentlich hast, kannst du jetzt beginnen dir Mitstreiter:innen und Unterstützer:innen für das Lokalteam zu suchen.
 
 Mitstreiter:innen sind die Menschen, die aktiv im Lokalteam mitarbeiten, Unterstützer:innen helfen dir dabei deine Lokalteam bekannt zumachen, Mitstreiter:innen zu finden, euer Engagement seelig, moralisch, finanziell … zu unterstützen.
 
 Denke daran, dein Projekt braucht beide, Mitstreiter:innen genauso wie Unterstützer:innen. Je mehr Menschen um das Projekt versammelt sind, so erfolgreicher wird es sein.
 
-**Welche Möglichkeiten, Strategien bieten sich für diese Suche an?**
+### 6. Strategien für die Suche
 
-_Hinweis: Die Auswahl der Möglichkeiten hängt sehr stark von der Größe deiner Kommune ab. In der Anonymität einer Großstadt ist es eher schwieriger, die gesamte Bevölkerung direkt anzusprechen, als in einer kleinen Kommune._
+**Mache dein Vorhaben, dein Projekt bekannt.** 
 
-#### * Kontakt zu Initiativen oder Vereinen in deiner Kommunne
-Besuche die Treffen, stelle dein Anliegeen vor und lote aus, welche Unterstützung du erhalten kannst. Lade Interessenten zu einem Onboarding ein.
+**Lade Interessenten zu einem Kick-off oder Onboarding ein.**
 
+_Hinweis 1: Die Auswahl der Möglichkeiten hängt sehr stark von der Größe deiner Kommune ab. In der Anonymität einer Großstadt ist es eher schwieriger, die gesamte Bevölkerung direkt anzusprechen, als in einer kleinen Kommune._
+_Hinweis 2: Crowdfounding-Plattformen unterstützen deine Suche nur bedingt. Geschätzte 8 % der Unterstützer kommen direkt über die Plattform.
+
+* Suche Kontakt zu Initiativen oder Vereinen in deiner Kommunne<br>
+   Besuche die Treffen, stelle dein Anliegen vor und lote aus, welche Unterstützung du erhalten kannst. 
+
+* Suche Kontakt zu den Bürger:innen deiner Kommune über Straßen- oder Haustürgesprächen, Aushänge<br>
+   Höre aufmersam zu und verknüpfe ihre Anliegen mit deinem.
+
+* Suche Kontakt zu Multiplikatoren, das können Vertreter aus Politik, Verwaltung, Wirtschaft, Bildung (Schulen und Kitas) …<br>
+   Es gibt viele Menschen, die dein Anliegen gerne unterstützen. Klimapolitik ist angekommen. Biete deine Unterstützung an.
+
+* Suche Kontakt zu lokalen Medien (Presse, Rundfunk, Fernsehen)<br>
+  Journasist:innen sind immer aus der Suche nach neuen Meldungen und Geschichten
+
+* Berichte in den Soziale Medien von deinem Vorhaben<br>
+   Verlasse dich nicht so sehr auf die Soziale Medien. Follower aus dem Bundesgebiet und der Welt können dich zwar liken, aber eine Mitarbeit oder Unterstützung ist meist ungewiss.
+
+* Nutze dein Netzwerk – Beruf, Freizeit, Sport, Familie, Verwandte und Bekannte –<br>
+   und hole dir von denen die Unterstützung die dich schon kennen. 
+
+**Die Suche nach Mitstreiter:innen und Unterstützer:innen ist der aufwendigste und anstrengendst Teil. Verzage nicht! Erinnere an dich in durchaus regelmäßigen, nicht zulangen Abständen.**
+
+Hast du eine E-Mail-Kontaktliste, dann schreibe alle **persönlich** an. Und sei fair. Biete ihnen die Möglichkeit sich aus der Liste streichen zu lassen.
 
 ## Zusammen starten
-### 5. Onboarding
+Du hast über einen gewissen Zeitraum für dein Lokalteam geworben und eine gute Anzahl hat Interesse bekundet, dann lade ein zum Kick-off.
+
+### 7. Kick-off
+* Projekt persönlich vorstellen
+* Basics besprechen
+  * Kommunikation
+  * erste Schritte
+  * nächstes Treffen
+* Wer ist dabei?
+
+Nachdem der Kick-off erfolgreich war (im Minimum bist du nicht mehr allein), ist dir die Gründung des Lokalteams deiner Kommune erfolgreich gelungen.
+
+### 8. Onboarding
+Ein Lokalteam unterliegt immer Veränderungen. Menschen gehen ab, Aufgaben kommen hinzu …
+
+Ein regelmäßiges Onboarding, wo neuen Intressierten das Projekt und das Lokalteam vorgestellt werden, sollte zum festen Bestandteil der Arbeit des Lokalteams gehören.
+
+Bei den Onboardings können nicht nur neue Aktive, sondern auch Unterstützer:innen gewonnen werden.
