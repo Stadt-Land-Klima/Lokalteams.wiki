@@ -13,7 +13,7 @@ Das Crowdfunding kann verschiedene Ausrichtung haben. Für Lokalteam sind zwei v
    Auch eine Verlinkung der Unterstützer auf der Website oder die Nennung auf einem Flyer ist eine Belohnung.
 
 Crowdfounding-Plattformen
-Plattformen bieten Unterstützung für beide oben genannten Arten von Crowdfounding an. Bei der Auswahl solltest du darauf achten. 
+Plattformen bieten Unterstützung für beide oben genannten Arten von Crowdfounding an. Bei der Auswahl solltest du darauf achten, ob sie für dich relevante anbieten. 
 
 Weiterhin ist auf den Kostenfaktor zu achten. Es wird zwischen Grundkosten und erfolgsabhängigen Kosten unterschieden. Dabei sind die Angebote ohne Grundkosten zu bevorzugen. Ein weiterer Punkt ist die Möglichkeit der Bezahldienstleistung (nur Paypal, oder gibt es noch andere)
 
