@@ -21,7 +21,7 @@ Das heißt, wenn du ein Lokaltem gründest, baust du eine Community auf. Dabei g
 Mit deinem Engagement bei [Stadt.Land.Klima!](https://www.stadt-land-klima.de) erweiterst du auch dein Netzwerk. Du kommst mit Lokalteams anderer Kommunen in Kontakt und erhältst [[Unterstützung durch das SLK!-Team]].
 
 ## Die Strategie im Überblick
-1. [[Ziele und Aufgaben bestimmen]]
+1. [Ziele und Aufgaben bestimmen](/Ziele und Aufgaben bestimmen/)
 2. Ziele und Aufgaben veröffentlichen
 3. Suche nach Aktivisti und Unterstützer:innen
 4. Zusammen starten
