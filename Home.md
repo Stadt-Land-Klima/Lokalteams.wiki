@@ -31,7 +31,7 @@
 * [[Argumentationshilfen]]
 * [Anschriften der Gemeinde- und Stadtverwaltungen](https://www.statistikportal.de/de/veroeffentlichungen/anschriftenverzeichnis)
 
-**9. [[Wie arbeite man mit Medien/Presse?]]**
+**9. [[Wie arbeite man mit der Presse?]]**
 * lokale Presse
 * lokale Influencer
 
