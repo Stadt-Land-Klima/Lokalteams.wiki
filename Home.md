@@ -16,8 +16,9 @@
 
 **5. [[Das Gesicht eines Lokalteams]]**
 
-**6. [[Das liebe Geld/Budget]]**
+**6. [[Das liebe Geld]]**
 * [[Förderung]]
+* [[Crowdfounding‐Plattformen]]
 
 **7. [[Hinweise zur Recherche]]**
 
