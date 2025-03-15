@@ -8,7 +8,7 @@ Das Crowdfunding kann verschiedene Ausrichtung haben. Für Lokalteam sind zwei v
 
 2. reward-based
 
-   Reward-based Crowdfunding bedeutet, dass Unterstützer:innen einer Kampagne, eines Projektes oder einer Organisation nichtfinanzielle Gegenleistungen erhalten. Das kann in unterschiedlicher Form erfolgen, als Produkt, einer Dienstleistung …
+   Reward-based Crowdfunding bedeutet, dass Unterstützer:innen einer Kampagne, eines Projektes oder einer Organisation **nichtfinanzielle Gegenleistungen** erhalten. Das kann in unterschiedlicher Form erfolgen, als Produkt, einer Dienstleistung …
 
    Auch eine Verlinkung der Unterstützer auf der Website oder die Nennung auf einem Flyer ist eine Belohnung.
 
