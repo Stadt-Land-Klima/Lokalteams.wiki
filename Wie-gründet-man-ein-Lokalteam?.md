@@ -121,4 +121,6 @@ Eine Auswahl an regionale Crowdfunding-Plattformen:
 
    Crowdfunding-Plattform für regionale Projekte https://www.99funken.de/
 
+#### * Crowdfunding ohne Internet
+
 ### 5. Onboarding
