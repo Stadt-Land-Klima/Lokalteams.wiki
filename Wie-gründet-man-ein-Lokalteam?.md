@@ -70,7 +70,7 @@ Auf einer Website richtet man eine **Landing-Page** ein, eine Seite auf die dire
 
 Da eine eigene Website in der ersten Zeit meist nicht machbar ist, kannnst du einen Service nutzen: [[Crowdfounding‐Plattformen]].
 
-Direkt Geldspenden zu sammeln, stellt auch bei der eigenen Website eine große Hürde dar. Gemeinnützige Organisationen haben eigene Konten und können darüber direkt Geldspenden annehmen. Als Initiative hast du diese Möglichkeiten nicht. [[Crowdfounding-Plattformen]] sind dazu gemacht auch für Privatpersonen und private Initiativen Geldspenden einzunehmen. (Private eingenommene Geldspenden sind in deiner Steuererklärung zu deklarieren.)
+Direkt Geldspenden zu sammeln, stellt auch bei der eigenen Website eine große Hürde dar. Gemeinnützige Organisationen haben eigene Konten und können darüber direkt Geldspenden annehmen. Als Initiative hast du diese Möglichkeiten nicht. [[Crowdfounding‐Plattformen]] sind dazu gemacht auch für Privatpersonen und private Initiativen Geldspenden einzunehmen. (_Private eingenommene Geldspenden sind in deiner Steuererklärung zu deklarieren._)
 
 Inhaltlich bringst du folgende Punkte unter:
 * Vision und Mission
@@ -86,7 +86,7 @@ als Zusatzangebot
 
 * Download der Kurzbeschreibung als PDF 
 
-Die meisten [[Crowdfounding-Plattformen]] bieten dir einen geführten Prozess und Unterstützung bei der Umsetzung an. Meist genügt eine E-Mail-Adresse für die Nutzung.
+Die meisten [[Crowdfounding‐Plattformen]] bieten dir einen geführten Prozess und Unterstützung bei der Umsetzung an. Meist genügt eine E-Mail-Adresse für die Nutzung.
 
 ### 5. Veröffentlichen ohne Internet
 Handzettel/Flyer, Aufkleber oder Aushänge (Drucksachen) können auch ihre Wirkung entfalten. Ihr Einsatz kann vom Auslegen im Gemeindebüro, verteilen bei Straßen- oder Haustürgesprächen, bis zur Wildplakatierung. (Achtung: Wildplakatierung kann negativ konotiert sein!)
