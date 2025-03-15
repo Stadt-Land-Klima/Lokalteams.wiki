@@ -23,8 +23,9 @@ Mit deinem Engagement bei [Stadt.Land.Klima!](https://www.stadt-land-klima.de) e
 ## Die Strategie im Überblick
 1. [Ziele und Aufgaben bestimmen](#Ziele-und-Aufgaben-bestimmen)
 2. [Ziele und Aufgaben veröffentlichen](#Ziele-und-Aufgaben-veröffentlichen)
-3. [Mitstreiter:innen und Unterstützer:innen suchen und binden](#Mitstreiter:innen-und-Unterstützer:innen-suchen-und-binden)
-4. Zusammen starten
+3. [Mitstreiter:innen und Unterstützer:innen suchen und binden](#Mitstreiterinnen-und-Unterstützerinnen-suchen-und-binden)
+4. [Zusammen starten](#Zusammen-starten)
+
 
 **Im folgenden beschreiben wir die Schritte, wie du den Prozess des Zusammenfindens im Detail organisieren kannst.**
 
@@ -135,4 +136,5 @@ Eine Auswahl an regionale Crowdfunding-Plattformen:
 
 #### * Crowdfunding ohne Internet
 
+## Zusammen starten
 ### 5. Onboarding
