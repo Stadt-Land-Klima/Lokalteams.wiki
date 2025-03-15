@@ -57,6 +57,9 @@ Eine reibungslose Zusammenarbeit muss organisiert werden.
 * Welchen zeitlicher Abllauf ist geplant? Wie hoch ist der zeitliche Aufwand?
 
 ## Ziele und Aufgaben veröffentlichen
+Indem du mit den ersten drei Schritten dein Vorhaben skizziert hast, kannst du jetzt beginnen dein Projekt zu veröffentlichen, mit dem **Ziel Mitstreiter:innen und Unterstützer:innen für das Lokalteam zu finden**.
+
+Das Internet wird dafür das bevorzugte Medium sein. In kleinen Kommunen können Handzettel/Flyer oder Aushänge genauso ein probates Mittel sein. Dabei unterstützen sie dich im direkten persönlichen Kontakt.
 
 ## Mitstreiter:innen und Unterstützer:innen suchen und binden
 
@@ -73,20 +76,7 @@ _Hinweis: Die Auswahl der Möglichkeiten hängt sehr stark von der Größe deine
 #### * Kontakt zu Initiativen oder Vereinen in deiner Kommunne
 Besuche die Treffen, stelle dein Anliegeen vor und lote aus, welche Unterstützung du erhalten kannst. Lade Interessenten zu einem Onboarding ein.
 
-#### * Aufbau einer Community mittels Crowdfunding
-Das Crowdfunding kann verschiedene Ausrichtung haben. Für Lokalteam sind zwei von Relevanz:
-
-1. donation-based
-
-   Beim donation-based Crowdfunding erhalten die Unterstützer keine direkte Gegenleistung für ihren Beitrag, der der unterstützenden Organisation oder dem unterstützendem Projekt zufließt. Im allgemeinen mit einer Spende zu vergleicheen
-
-   Dabei kann der eingeworbene Beitrag in Form von **Mitarbeit, Zeit-, Geld- und Sachspenden oder Serviceleistungen** bestehen. Eine Serviceleistung kann von der Bereitstellung von Räumen, Vermittlung von Kontakten bis zur Übernahme von Kommunikationsleistungen reichen.
-
-2. reward-based
-
-   Reward-based Crowdfunding bedeutet, dass Unterstützer:innen einer Kampagne, eines Projektes oder einer Organisation nichtfinanzielle Gegenleistungen erhalten. Das kann in unterschiedlicher Form erfolgen, als Produkt, einer Dienstleistung …
-
-   Auch eine Verlinkung der Unterstützer auf der Website oder die Nennung auf einem Flyer ist eine Belohnung.
+#### * Aufbau einer Community mittels [[Crowdfunding für Lokalteams]]
 
 #### * Crowdfunding im Internet
 Für das Crowdfunding im Internet gibt es zwei Möglichkeiten:
@@ -109,30 +99,10 @@ als Zusatzangebot
 
 * Download der Kurzbeschreibung als PDF 
 
-Da eine eigene Website in der ersten Zeit meist nicht möglich ist, kannnst du einen Service nutzen: Crowdfounding-Plattformen.
+Da eine eigene Website in der ersten Zeit meist nicht möglich ist, kannnst du einen Service nutzen: [[Crowdfounding-Plattformen]].
 
-Direkt Geldspenden zu sammeln, stellt auch bei der eigenen Website eine große Hürde dar. Gemeinnützige Organisationen haben eigene Konten und können darüber direkt Geldspenden annehmen. Als Initiative hast du diese Möglichkeiten nicht. Crowdfounding-Plattformen sind dazu gemacht auch für Privatpersonen und private Initiativen Geldspenden einzunehmen. (Private eingenommene Geldspenden sind in deiner Steuererklärung zu deklarieren.)
+Direkt Geldspenden zu sammeln, stellt auch bei der eigenen Website eine große Hürde dar. Gemeinnützige Organisationen haben eigene Konten und können darüber direkt Geldspenden annehmen. Als Initiative hast du diese Möglichkeiten nicht. [[Crowdfounding-Plattformen]] sind dazu gemacht auch für Privatpersonen und private Initiativen Geldspenden einzunehmen. (Private eingenommene Geldspenden sind in deiner Steuererklärung zu deklarieren.)
 
-##### 2. Über Crowdfounding-Plattformen
-Plattformen bieten Unterstützung für beide oben genannten Arten von Crowdfounding an. Bei der Auswahl solltest du darauf achten. 
-
-Weiterhin ist auf den Kostenfaktor zu achten. Es wird zwischen Grundkosten und erfolgsabhängigen Kosten unterschieden. Dabei sind die Angebote ohne Grundkosten zu bevorzugen. Ein weiterer Punkt ist die Möglichkeit der Bezahldienstleistung (nur Paypal, oder gibt es noch andere)
-
-Eine Übersicht gibt es bei [crowdfunding.de](https://www.crowdfunding.de/plattformen/)
-
-Eine Auswahl an regionale Crowdfunding-Plattformen:
-* **Viele Schaffen Mehr:**
-
-  Regionales Crowdfunding mit den Volksbanken Raiffeisenbanken https://www.viele-schaffen-mehr.de/
-* **WIR BEWEGEN.SH**
-
-   Spendenplattform der Investitionsbank Schleswig-Holstein https://www.wir-bewegen.sh/
-* **bw crowd**
-
-   Crowdfunding für Baden-Württemberg https://www.baden-wuerttemberg-crowd.de/
-* 99 Funken
-
-   Crowdfunding-Plattform für regionale Projekte https://www.99funken.de/
 
 #### * Crowdfunding ohne Internet
 
