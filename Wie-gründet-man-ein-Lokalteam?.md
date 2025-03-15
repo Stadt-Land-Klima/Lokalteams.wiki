@@ -4,11 +4,7 @@ Zitat Handbuch zum Handeln Radikale Töchter- angefragt
 
 Für die Gründung eines Lokalteams braucht es engagierte Leute aus der [[Community]] und einen Plan. Dabei ist gründen nicht das richtige Wort. Vllt. ist ein Lokalteam bilden, einrichten, als Lokalteam zusammenfinden weitaus treffender. Denn es muss kein [Verein](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Was-ist-ein-Lokalteam%3F#organisation) oder ähnliches gegründet werden.
 
-## Die Strategie im Überblick
-1. Ziele und Aufgaben bestimmen
-2. Ziele und Aufgaben veröffentlichen
-3. Suche nach Aktivisti und Unterstützer:innen
-4. Zusammen starten
+## Vorbemerkung
 
 Noch kurz zu den hier verwendeten Begriffen Netzwerk und Community.
 
@@ -24,6 +20,11 @@ Das heißt, wenn du ein Lokaltem gründest, baust du eine Community auf. Dabei g
 
 Mit deinem Engagement bei [Stadt.Land.Klima!](https://www.stadt-land-klima.de) erweiterst du auch dein Netzwerk. Du kommst mit Lokalteams anderer Kommunen in Kontakt und erhältst [[Unterstützung durch das SLK!-Team]].
 
+## Die Strategie im Überblick
+1. Ziele und Aufgaben bestimmen
+2. Ziele und Aufgaben veröffentlichen
+3. Suche nach Aktivisti und Unterstützer:innen
+4. Zusammen starten
 
 **Hier findest du die Schritte, wie du den Prozess des Zusammenfindens organisieren kannst.**
 
