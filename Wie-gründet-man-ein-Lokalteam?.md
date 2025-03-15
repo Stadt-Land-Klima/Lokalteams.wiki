@@ -51,15 +51,45 @@ Oder du schreibst schon ein vorläufiges [Kurzporträt](https://github.com/Stadt
 
 ### 3. Zusammenarbeit
 Eine reibungslose Zusammenarbeit muss organisiert werden.
+
+Skizziere folgende Punkte:
 * Wo und wann findet der Austausch statt?
 * Gibt es einen „Chef“ oder arbeitet ihr ohne Hierarchie zusammen? (Hinweise zur Organisation findes du  unter [[Was ist ein Lokalteam?]])
 * Welche Kommunikationskanäle, [Mastodon](https://joinmastodon.org/de), Signal, Telegram, WhatsApp nutzt ihr? 
 * Welchen zeitlicher Abllauf ist geplant? Wie hoch ist der zeitliche Aufwand?
 
+Beachte, dass in der folgenden Zeit, mit wachsender Zahl der Mitmachenden im Lokalteam; sich Änderungen und Anpassungen geben werden.
+
 ## Ziele und Aufgaben veröffentlichen
-Indem du mit den ersten drei Schritten dein Vorhaben skizziert hast, kannst du jetzt beginnen dein Projekt zu veröffentlichen, mit dem **Ziel Mitstreiter:innen und Unterstützer:innen für das Lokalteam zu finden**.
+Indem du mit den ersten drei Schritten dein Vorhaben skizziert hast, kannst du jetzt beginnen dein Projekt zu veröffentlichen, mit dem **Ziel: Mitstreiter:innen und Unterstützer:innen für das Lokalteam zu finden**.
 
 Das Internet wird dafür das bevorzugte Medium sein. In kleinen Kommunen können Handzettel/Flyer oder Aushänge genauso ein probates Mittel sein. Dabei unterstützen sie dich im direkten persönlichen Kontakt.
+
+### * Veröffentlichen im Internet
+Auf einer Website richtet man eine **Landing-Page** ein. Eine Seite auf die direkt verwiesen werden kann. Beim Start eines Lokalteams biete sich die Home-Seite dazu an.
+Da eine eigene Website in der ersten Zeit meist nicht möglich ist, kannnst du einen Service nutzen: [[Crowdfounding-Plattformen]].
+
+Direkt Geldspenden zu sammeln, stellt auch bei der eigenen Website eine große Hürde dar. Gemeinnützige Organisationen haben eigene Konten und können darüber direkt Geldspenden annehmen. Als Initiative hast du diese Möglichkeiten nicht. [[Crowdfounding-Plattformen]] sind dazu gemacht auch für Privatpersonen und private Initiativen Geldspenden einzunehmen. (Private eingenommene Geldspenden sind in deiner Steuererklärung zu deklarieren.)
+
+
+Inhaltlich bringst du folgende Punkte unter:
+* Vision und Mission
+* Aufgaben und
+* Zusammenarbeit
+
+und den Call to Action
+* Möglichkeit der Kontaktaufnahme
+* Termine eines Treffens (Onboarding) mit Anmeldung
+* Vernetzung über SoMe-Plattformen (LinkedIn, Instagram …)
+
+als Zusatzangebot
+
+* Download der Kurzbeschreibung als PDF 
+
+
+
+#### * Crowdfunding ohne Internet
+
 
 ## Mitstreiter:innen und Unterstützer:innen suchen und binden
 
@@ -76,35 +106,6 @@ _Hinweis: Die Auswahl der Möglichkeiten hängt sehr stark von der Größe deine
 #### * Kontakt zu Initiativen oder Vereinen in deiner Kommunne
 Besuche die Treffen, stelle dein Anliegeen vor und lote aus, welche Unterstützung du erhalten kannst. Lade Interessenten zu einem Onboarding ein.
 
-#### * Aufbau einer Community mittels [[Crowdfunding für Lokalteams]]
-
-#### * Crowdfunding im Internet
-Für das Crowdfunding im Internet gibt es zwei Möglichkeiten:
-
-##### 1. Über eigene Website 
-
-Auf der eigenen Website richtet man eine Landing-Page ein. Eine Seite auf die direkt verwiesen werden kann. Beim Start eines Lokalteams biete sich die Home-Seite dazu an.
-
-Inhaltlich bringst du folgende Punkte unter:
-* Vision und Mission
-* Aufgaben und
-* Zusammenarbeit
-
-und den Call to Action
-* Möglichkeit der Kontaktaufnahme
-* Termine eines Treffens (Onboarding) mit Anmeldung
-* Vernetzung über SoMe-Plattformen (LinkedIn, Instagram …)
-
-als Zusatzangebot
-
-* Download der Kurzbeschreibung als PDF 
-
-Da eine eigene Website in der ersten Zeit meist nicht möglich ist, kannnst du einen Service nutzen: [[Crowdfounding-Plattformen]].
-
-Direkt Geldspenden zu sammeln, stellt auch bei der eigenen Website eine große Hürde dar. Gemeinnützige Organisationen haben eigene Konten und können darüber direkt Geldspenden annehmen. Als Initiative hast du diese Möglichkeiten nicht. [[Crowdfounding-Plattformen]] sind dazu gemacht auch für Privatpersonen und private Initiativen Geldspenden einzunehmen. (Private eingenommene Geldspenden sind in deiner Steuererklärung zu deklarieren.)
-
-
-#### * Crowdfunding ohne Internet
 
 ## Zusammen starten
 ### 5. Onboarding
