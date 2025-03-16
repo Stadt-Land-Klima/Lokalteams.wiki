@@ -18,13 +18,14 @@ Ein [Lokalteam](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Was-ist-ein-
 
 Das heißt, wenn du ein Lokaltem gründest, baust du eine Community auf. Dabei greifst du auf dein Netzwerk zurück.
 
-Mit deinem Engagement bei [Stadt.Land.Klima!](https://www.stadt-land-klima.de) erweiterst du auch dein Netzwerk. Du kommst mit Lokalteams anderer Kommunen in Kontakt und erhältst [[Unterstützung durch das SLK!-Team]].
+Mit deinem Engagement bei [Stadt.Land.Klima!](https://www.stadt-land-klima.de) erweiterst du auch dein Netzwerk. Du kommst mit Lokalteams anderer Kommunen in Kontakt und erhältst [[Unterstützung durch das SLK!‐Team]].
 
 ## Die Strategie im Überblick
 1. [Ziele und Aufgaben bestimmen](#Ziele-und-Aufgaben-bestimmen)
 2. [Ziele und Aufgaben veröffentlichen](#Ziele-und-Aufgaben-veröffentlichen)
 3. [Mitstreiter:innen und Unterstützer:innen suchen und binden](#Mitstreiterinnen-und-Unterstützerinnen-suchen-und-binden)
 4. [Zusammen starten](#Zusammen-starten)
+5. [Und so geht es weiter](#Und-so-geht-es-weiter)
 
 
 **Im folgenden beschreiben wir die sieben Schritte, wie du den Prozess des Zusammenfindens im Detail organisieren kannst.**
@@ -159,21 +160,36 @@ Du hast über einen gewissen Zeitraum für dein Lokalteam geworben und eine gute
 
 Nachdem der Kick-off erfolgreich war (im Minimum bist du nicht mehr allein), ist dir die Gründung des Lokalteams deiner Kommune erfolgreich gelungen.
 
-Und das sind die nächsten Aufgaben:
+## Und so geht es weiter
 
-[[Onboarding]]
-Ein Lokalteam unterliegt immer Veränderungen. Menschen gehen ab, Aufgaben kommen hinzu …
+* [[Onboarding]]
 
-Ein regelmäßiges Onboarding, wo neuen Intressierten das Projekt und das Lokalteam vorgestellt werden, sollte zum festen Bestandteil der Arbeit des Lokalteams gehören.
-
+Ein Lokalteam unterliegt immer Veränderungen. Menschen gehen ab, Aufgaben kommen hinzu …<br>
+Ein regelmäßiges Onboarding, wo neuen Intressierten das Projekt und das Lokalteam vorgestellt werden, sollte zum festen Bestandteil der Arbeit des Lokalteams gehören.<br>
 Bei den Onboardings können nicht nur neue Aktive, sondern auch Unterstützer:innen gewonnen werden.
 
-[[Das liebe Geld]]
+* [[Das liebe Geld]]
 
-[[Hinweise zur Recherche]]
+Du wirst für eure Arbeit auch finanzielle Unterstützung brauchen. <br>
+In diesem Abschnitt gibt es Hinweise zu [Förderung](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/F%C3%B6rderung), [Crowdfounding‐Plattformen](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Crowdfounding%E2%80%90Plattformen) und zur
+    [Budgetverwaltung](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Budget-verwalten).
 
-[[Hinweise zur Bewertung]]
+* [[Hinweise zur Recherche]]
 
-[[Wie spreche ich mit der Politik und Verwaltung?]]
+Vor der Bewertung des Stands deiner Kommune in Sachen Klimaschutz steht eine umfassende Recherche.<br> 
+Schau dir unsere Hinweise dazu an.
 
-[[Wie arbeite man mit der Presse?]]
+* [[Hinweise zur Bewertung]]
+
+Es ist nicht immer einach aus dem Recherchierten die richtige Bewertung abzuleiten.
+
+* [[Wie spreche ich mit der Politik und Verwaltung?]]
+
+In diesem Beitrag gibt es einen Fahrplan für die Gespräche: Gründe, Vorbereitung, Ansprechpartner:innen finden, Gespräche führen …
+
+* [[Wie arbeite man mit der Presse?]]
+
+Mit der lokalen Presse zusammen zuarbeiten ist ein großes Plus. Einige Basics zeigen wir hier auf.
+
+* [[Unterstützung durch das SLK!‐Team]]
+
