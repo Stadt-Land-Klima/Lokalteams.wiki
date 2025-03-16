@@ -45,7 +45,7 @@ Oder du schreibst schon ein vorläufiges [Kurzporträt](https://github.com/Stadt
 ### 2. Aufgaben
 Überlege dir, welche Aufgaben zu erledigen sind und wie du dir die Zusammenarbeit vorstellst. Welche Fähigkeiten und Talente bringst du ein und welche werden noch gebraucht. Verschwende aber keine vorerst nicht gebrauchte, sondern erweitere das Aufgabengebiet oder führe sie an die Aufgaben heran.
 
-1. Die erste Aufgabe der Lokalteams ist die Recherche des aktuellen Stands der Klimaschutzmaßnahmen in deiner Kommune. Nach der Recherche kommt die Bewertung.
+1. Die erste Aufgabe der Lokalteams ist die **Recherche des aktuellen Stands der Klimaschutzmaßnahmen** in deiner Kommune. Nach der Recherche kommt die **Bewertung**.
 2. Im weiteren müssen die Ergebnisse bei Politik, Verwaltung und bei den Bürger:innen bekannt gemacht und Reaktionen darauf eingeholt werden.
 3. Die Kür ist es, selbst bei der Umsetzung von Maßnahmen in deiner Kommune mitzuwirken.
 
@@ -69,6 +69,8 @@ Das Internet wird dafür das bevorzugte Medium sein. In kleinen Kommunen können
 Auf einer Website richtet man eine **Landing-Page** ein, eine Seite auf die direkt verwiesen/verlinkt werden kann. 
 
 Da eine eigene Website in der ersten Zeit meist nicht machbar ist, kannnst du einen Service nutzen: [[Crowdfounding‐Plattformen]].
+
+Weiterhin bieten Plattformen [wie reflecta.network](https://www.reflecta.network/) oder [wechange](https://wechange.de/cms/) eine einfache und kostengünstige (über Spende) Möglichkeit an, eine Landing-Page oder Projektseite einzurichten. (_Außerdem bieten sie noch weitere wertvolle Features für die Arbeit im Lokalteam._)
 
 Direkt Geldspenden zu sammeln, stellt auch bei der eigenen Website eine große Hürde dar. Gemeinnützige Organisationen haben eigene Konten und können darüber direkt Geldspenden annehmen. Als Initiative hast du diese Möglichkeiten nicht. [[Crowdfounding‐Plattformen]] sind dazu gemacht auch für Privatpersonen und private Initiativen Geldspenden einzunehmen. (_Private eingenommene Geldspenden sind in deiner Steuererklärung zu deklarieren._)
 
