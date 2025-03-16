@@ -70,7 +70,7 @@ Auf einer Website richtet man eine **Landing-Page** ein, eine Seite auf die dire
 
 Da eine eigene Website in der ersten Zeit meist nicht machbar ist, kannnst du einen Service nutzen: [[Crowdfounding‐Plattformen]].
 
-Weiterhin bieten Plattformen [wie reflecta.network](https://www.reflecta.network/) oder [wechange](https://wechange.de/cms/) eine einfache und kostengünstige (über Spende) Möglichkeit an, eine Landing-Page oder Projektseite einzurichten. (_Außerdem bieten sie noch weitere wertvolle Features für die Arbeit im Lokalteam._)
+Weiterhin bieten Community-Plattformen [wie reflecta.network](https://www.reflecta.network/) oder [wechange](https://wechange.de/cms/) eine einfache und kostengünstige (über Spende) Möglichkeit an, eine Landing-Page oder Projektseite einzurichten. (_Außerdem bieten sie noch weitere wertvolle Features für die Arbeit im Lokalteam._)
 
 Direkt Geldspenden zu sammeln, stellt auch bei der eigenen Website eine große Hürde dar. Gemeinnützige Organisationen haben eigene Konten und können darüber direkt Geldspenden annehmen. Als Initiative hast du diese Möglichkeiten nicht. [[Crowdfounding‐Plattformen]] sind dazu gemacht auch für Privatpersonen und private Initiativen Geldspenden einzunehmen. (_Private eingenommene Geldspenden sind in deiner Steuererklärung zu deklarieren._)
 
@@ -124,6 +124,8 @@ _Hinweis 2: Crowdfounding-Plattformen unterstützen deine Suche nur bedingt. Ges
 
 * Suche Kontakt zu Initiativen oder Vereinen in deiner Kommunne<br>
    Besuche die Treffen, stelle dein Anliegen vor und lote aus, welche Unterstützung du erhalten kannst. 
+
+* Nutze über Community-Plattformen [wie reflecta.network](https://www.reflecta.network/) oder [wechange](https://wechange.de/cms/) das Matching und die Ankündigung von Veranstaltungen
 
 * Suche Kontakt zu den Bürger:innen deiner Kommune über Straßen- oder Haustürgesprächen, Aushänge<br>
    Höre aufmersam zu und verknüpfe ihre Anliegen mit deinem.
