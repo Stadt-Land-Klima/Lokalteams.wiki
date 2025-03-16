@@ -12,7 +12,12 @@
    * [Elevatorpitch/Kurzvorstellung](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Was-ist-ein-Lokalteam%3F#elevatorpitchkurzvorstellung)
 
 **4. [[Wie gründet man ein Lokalteam?]]**
-* [[Aufbau eines Lokalteams einer Community]]
+   1. [Ziele und Aufgaben bestimmen](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Wie-gr%C3%BCndet-man-ein-Lokalteam%3F#Ziele-und-Aufgaben-bestimmen)
+   2. [Ziele und Aufgaben veröffentlichen](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Wie-gr%C3%BCndet-man-ein-Lokalteam%3F#Ziele-und-Aufgaben-ver%C3%B6ffentlichen)
+   3. [Mitstreiter:innen und Unterstützer:innen suchen und binden](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Wie-gr%C3%BCndet-man-ein-Lokalteam%3F#Mitstreiterinnen-und-Unterst%C3%BCtzerinnen-suchen-und-binden)
+   4. [Zusammen starten](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Wie-gr%C3%BCndet-man-ein-Lokalteam%3F#Zusammen-starten)
+   5. [Und so geht es weiter](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Wie-gr%C3%BCndet-man-ein-Lokalteam%3F#Und-so-geht-es-weiter)
+
 
 **5. [[Das Gesicht eines Lokalteams]]**
 
