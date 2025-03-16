@@ -31,8 +31,12 @@
 * [[Crowdfounding‐Plattformen]]
 
 **7. [[Hinweise zur Recherche]]**
+* [Wie kommen ich an Daten?](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Hinweise-zur-Recherche#wie-kommen-ich-an-daten)
+* [Recherche-Strategie](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Hinweise-zur-Recherche#recherche-strategie)
 
-**8. [[Wie spreche ich mit der Politik und Verwaltung?]]**
+**8. [[Hinweise zur Bewertung]]
+
+**9. [[Wie spreche ich mit der Politik und Verwaltung?]]**
 * [Warum solltest du Gespräche mit Kommunalpolitiker:innen und der Verwaltung suchen?](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Wie-spreche-ich-mit-der-Politik-und-Verwaltung%3F#warum-solltest-du-gespr%C3%A4che-mit-kommunalpolitikerinnen-und-der-verwaltung-suchen)
 * [Fokussierung](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Wie-spreche-ich-mit-der-Politik-und-Verwaltung%3F#fokussierung)
 * [Ansprechpartner:in finden](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Wie-spreche-ich-mit-der-Politik-und-Verwaltung%3F#ansprechpartnerin-finden)
@@ -42,14 +46,14 @@
 * [[Argumentationshilfen]]
 * [Anschriften der Gemeinde- und Stadtverwaltungen](https://www.statistikportal.de/de/veroeffentlichungen/anschriftenverzeichnis)
 
-**9. [[Wie arbeite man mit der Presse?]]**
+**10. [[Wie arbeite man mit der Presse?]]**
 * lokale Presse
 * lokale Influencer
 
-**10. [[Marketing]]**
+**11. [[Marketing]]**
 * [Corporate Design](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Marketing#corporate-design)
 * [Kommunikation Ranking](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Marketing#kommunikation-ranking)
 
-**11. [[Beispiele und Erfahrungsberichte]]**
+**12. [[Beispiele und Erfahrungsberichte]]**
 
-**12. [[Mitarbeit am SLK!-Hanbuch]]**
+**13. [[Mitarbeit am SLK!-Hanbuch]]**
