@@ -34,7 +34,7 @@
 * [Wie kommen ich an Daten?](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Hinweise-zur-Recherche#wie-kommen-ich-an-daten)
 * [Recherche-Strategie](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Hinweise-zur-Recherche#recherche-strategie)
 
-**8. [[Hinweise zur Bewertung]]
+**8. [[Hinweise zur Bewertung]]**
 
 **9. [[Wie spreche ich mit der Politik und Verwaltung?]]**
 * [Warum solltest du Gespräche mit Kommunalpolitiker:innen und der Verwaltung suchen?](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Wie-spreche-ich-mit-der-Politik-und-Verwaltung%3F#warum-solltest-du-gespr%C3%A4che-mit-kommunalpolitikerinnen-und-der-verwaltung-suchen)
@@ -56,4 +56,6 @@
 
 **12. [[Beispiele und Erfahrungsberichte]]**
 
-**13. [[Mitarbeit am SLK!-Hanbuch]]**
+**13. [[Unterstützung durch das SLK!‐Team]]
+
+**14. [[Mitarbeit am SLK!-Hanbuch]]**
