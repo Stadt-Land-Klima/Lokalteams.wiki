@@ -20,6 +20,11 @@
 
 
 **5. [[Das Gesicht eines Lokalteams]]**
+* [Name des Lokalteams](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Das-Gesicht-eines-Lokalteams#name-des-lokalteams)
+* [Logo des Lokalteams](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Das-Gesicht-eines-Lokalteams#logo-des-lokalteams)
+* [Kurzporträt](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Das-Gesicht-eines-Lokalteams#kurzportr%C3%A4t)
+* [Elevatorpitch](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Das-Gesicht-eines-Lokalteams#elevatorpitch)
+* [Informationsmaterial](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Das-Gesicht-eines-Lokalteams#informationsmaterial)
 
 **6. [[Das liebe Geld]]**
 * [[Förderung]]
