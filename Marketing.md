@@ -4,21 +4,30 @@ Dabei ist der [Code of Conduct](https://github.com/OttoCFF/sustainable_creatives
 Im Abschnitt [Lokalteams](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Mitmachen-bei-Stadt.Land.Klima!#lokalteams) sind die wichtigsten Eckpunkte beschrieben.
 
 ## Corporate Design
-Das Corporate Design von Stadt.Land.Klima! besteht aus den Komponenten Logo und Farben.
+Das Corporate Design von Stadt.Land.Klima! besteht aus den Komponenten Logo, Schrift und Farben.
 
 Es lässt viel Spielraum für die Anwendung bei Lokalteams.
 
-**Logo Langversion**
+Es bietet sich auch die Möglichkeit ein eigenständiges Erscheinungsbild zu entwickeln oder eine lokale [Variante der Stadt.Land.Klima!-Logos und Corporate Design](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Das-Gesicht-eines-Lokalteams#logo-des-lokalteams) zu entwickeln.
 
-![SLK!-Logo](https://www.stadt-land-klima.de/backend/assets/e6637b34-cabe-4040-b8cd-c28c0087c23b)
+### Logo Lang- und Kompaktversion
 
-**Logo Kompaktversion**
+<img height="170" alt="grafik" src="https://www.stadt-land-klima.de/backend/assets/e6637b34-cabe-4040-b8cd-c28c0087c23b" />&nbsp;&nbsp;&nbsp;&nbsp;
+<img height="170" alt="grafik" src="https://github.com/user-attachments/assets/6440403b-a17d-4cdd-bb72-9cc425d3cd6c" />
 
-![Stadt-Land-Klima-Logo-quadratisch](https://github.com/user-attachments/assets/6440403b-a17d-4cdd-bb72-9cc425d3cd6c)
 
-**Farben**
+### Farben
 
-![](https://www.stadt-land-klima.de/backend/assets/f8954eea-2409-496c-ba89-ff22a2bbdcca)
+<img width="600" alt="grafik" src="https://www.stadt-land-klima.de/backend/assets/f8954eea-2409-496c-ba89-ff22a2bbdcca" />
+
+### Schrift
+
+Als Schriften setzen wir die Roboto Condensed und die Inter ein.
+
+<img width="500" alt="grafik" src="https://github.com/user-attachments/assets/1cabe271-c32b-40e4-a8f3-673668df4041" />
+
+Beide Schriften sind unter freier Lizenz verfügbar. (Download: [Roboto Condensed](https://github.com/FontFaceKit/robotocondensed), [Inter](https://github.com/rsms/inter))
+
 
 ## Kommunikation Ranking
 Im folgenden sind zwei Beispiele für die Kommunikation des Rankings der Kommune angeführt.
