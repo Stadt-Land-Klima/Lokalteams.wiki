@@ -138,7 +138,7 @@ _Hinweis 2: Crowdfounding-Plattformen unterstützen deine Suche nur bedingt. Ges
   Journasist:innen sind immer aus der Suche nach neuen Meldungen und Geschichten
 
 * Berichte in den Soziale Medien von deinem Vorhaben<br>
-   Verlasse dich nicht so sehr auf die Soziale Medien. Follower aus dem Bundesgebiet und der Welt können dich zwar liken, aber eine Mitarbeit oder Unterstützung ist meist ungewiss.
+   Verlasse dich nicht so sehr auf die Soziale Medien. Follower aus dem Bundesgebiet und der Welt können dich zwar liken, aber eine Mitarbeit oder Unterstützung ist meist ungewiss. (Hinweis: Nutze auch die Alternative [Fediverse](https://joinfediverse.wiki/Main_Page/de) mit den starken [lokalen Instanzen für Deutschland](https://joinfediverse.wiki/Instances#Germany).)
 
 * Nutze dein Netzwerk – Beruf, Freizeit, Sport, Familie, Verwandte und Bekannte –<br>
    und hole dir von denen die Unterstützung die dich schon kennen. 
