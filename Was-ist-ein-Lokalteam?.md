@@ -35,6 +35,8 @@ Die Lokalteams sind kein Bestandteil des Trägerverein Stadt.Land.Klima! e. V. D
 
 [[Das Gesicht eines Lokalteams]]
 
+[[Unterstützung durch das SLK!‐Team]]
+
 
 
 
