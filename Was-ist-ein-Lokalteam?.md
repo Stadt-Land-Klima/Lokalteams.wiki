@@ -1,7 +1,9 @@
 Lokalteam bezeichnet eine Gruppe/[[Community]] von Menschen, die sich für die klimapolitischen Belange in ihrer Kommune engagieren.
 Das Lokalteam kann sich aus Menschen aus verschiedenen anderer Gruppen oder Organisationen zusammensetzen.
 
-**Die Mitglieder eines SLK!-Lokalteams verpflichten sich zur [Einhaltung der Code of Conducts (CoC)](https://www.stadt-land-klima.de/code-of-conduct).**
+Die Mitglieder eines Lokalteams sind [[Klimachecker]]!
+
+**Die Mitglieder eines SLK!-Lokalteams verpflichten sich zur Einhaltung des [[Code of Conduct (CoC)]].**
 
 **Das Wichtigste ist das Interesse und da Engagement für den kommunalen Klimaschutz, oder für bestimmte [Maßnahmen](https://www.stadt-land-klima.de/measures).** Zu den Quellen und den Kriterien zur Auswahl der Maßnahmen kannst du [hier lesen](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Kriterien-f%C3%BCr-die-Auswahl-der-Ma%C3%9Fnahmen-zur-Bewertung).
 
