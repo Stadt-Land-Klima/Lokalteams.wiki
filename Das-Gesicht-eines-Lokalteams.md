@@ -40,8 +40,17 @@ Wenn es bei der Bewerbung um finanzielle Unterstützung ([[Förderung]]) geht, k
 
 Siehe auch [Fördergespräch](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/F%C3%B6rderung#f%C3%B6rdergespr%C3%A4ch)
 
-## Elevatorpitch
+## Elevator Pitch
 
+Überzeugend vorstellen – und das in nur 30 Sekunden! – das ist einn sogenannter Elevator Pitch.
+
+In vier Schritten zur wirkungsvollen Selbstpräsentation:
+* Was genau tust du/tut das Lokalteam?
+* Mit welchem Problem hat deine/eure Kommune zu kämpfen? Welche Probleme löst du/das Lokalteam für deine Kommune?
+* Wer ist deine/eure Kommune? (Denke als erstes an die Bürger:innen, und dann an Verwaltung, Politik und vllt. auch an Besucher:innen)
+* Wie löst du/das Lokalteam das Problem?
+
+Eine allgemeine Anleitung zum Aufbau eines Elevator Pitch findest du [hier/externer Link](https://michaelgeerdts.com/2021/11/09/elevator-pitch-stellen-sie-sich-in-30-sekunden-wirkungsvoll-vor/).
 ## Informationsmaterial
 
 Einen kleine Flyer mit Informationen über eure Arbeit und Aufbau eures Lokalteams (Imageflyer) schadet nie. Denkt dabei an die zur Verfügung stehenden Ressourcen (Budget) und die durch den Druck benötigten (Ressourcen (Papier, Druckfarbe, Lieferung, evtl. Verteilung).
