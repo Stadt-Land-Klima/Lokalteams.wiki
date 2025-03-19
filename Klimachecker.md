@@ -3,3 +3,13 @@ Die Mitglieder eines [Lokalteams](Was-ist-ein-Lokalteam?) sind Klimachecker!
 **Die Mitglieder eines SLK!-Lokalteams verpflichten sich zur Einhaltung des [[Code of Conduct (CoC)]].**
 
 ![SLK!-Klimachecker](https://github.com/user-attachments/assets/1b5e21a8-298e-4f96-ab65-a04551c41284)
+
+### Weiterführende Beiträge
+
+[[Was ist ein Lokalteam?]]
+
+[[Wie gründet man ein Lokalteam?]]
+
+[[Über Stadt.Land.Klima!]]
+
+[[Mitmachen bei Stadt.Land.Klima!]]
