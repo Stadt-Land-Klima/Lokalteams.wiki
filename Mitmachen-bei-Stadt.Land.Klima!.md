@@ -1,6 +1,6 @@
 Du kannst dich bei Stadt.Land.Klima! an verschieden Stellen engagieren.
-- als Klimachecker arbeitest du an der Bewertung deiner Kommune
-- als Entwickler arbeitest du an der Web-App mit oder baust das Portal mit auf
+- als [[Klimachecker]] arbeitest du an der Bewertung deiner Kommune
+- als Entwickler arbeitest du im Developer-Team an der Web-App mit oder baust das Portal mit auf [[Die Stadt.LandKlima!‐App]]
 - oder du bringst deine Kompetenzen in Aufbau und Weiterentwicklung der Organisation ein.
 
 
