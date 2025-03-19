@@ -9,7 +9,7 @@
 * [Organisation](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Was-ist-ein-Lokalteam%3F#organisation)
    * [Zusammenarbeit mit vorhandenen lokalen (Klima-)Gruppen, Initiativen, Vereinen](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Was-ist-ein-Lokalteam%3F#zusammenarbeit-mit-vorhandenen-lokalen-klima-gruppen-initiativen-vereinen)
    * [Rechtliches](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Was-ist-ein-Lokalteam%3F#rechtliches)
-   * [Elevatorpitch/Kurzvorstellung](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Was-ist-ein-Lokalteam%3F#elevatorpitchkurzvorstellung)
+   
 
 **4. [[Wie gründet man ein Lokalteam?]]**
    1. [Ziele und Aufgaben bestimmen](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Wie-gr%C3%BCndet-man-ein-Lokalteam%3F#Ziele-und-Aufgaben-bestimmen)
@@ -23,7 +23,7 @@
 * [Name des Lokalteams](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Das-Gesicht-eines-Lokalteams#name-des-lokalteams)
 * [Logo des Lokalteams](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Das-Gesicht-eines-Lokalteams#logo-des-lokalteams)
 * [Kurzporträt](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Das-Gesicht-eines-Lokalteams#kurzportr%C3%A4t)
-* [Elevatorpitch](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Das-Gesicht-eines-Lokalteams#elevatorpitch)
+* [Elevator Pitch](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Das-Gesicht-eines-Lokalteams#elevator-pitch)
 * [Informationsmaterial](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Das-Gesicht-eines-Lokalteams#informationsmaterial)
 
 **6. [[Das liebe Geld]]**
