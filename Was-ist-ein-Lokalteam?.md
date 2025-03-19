@@ -3,7 +3,7 @@ Das Lokalteam kann sich aus Menschen aus verschiedenen anderer Gruppen oder Orga
 
 **Die Mitglieder eines SLK!-Lokalteams verpflichten sich zur [Einhaltung der Code of Conducts (CoC)](https://www.stadt-land-klima.de/code-of-conduct).**
 
-**Das Wichtigste ist das Interesse und da Engagement für den kommunalen Klimaschutz, oder für bestimmte [Maßnahmen](https://www.stadt-land-klima.de/measures).**
+**Das Wichtigste ist das Interesse und da Engagement für den kommunalen Klimaschutz, oder für bestimmte [Maßnahmen](https://www.stadt-land-klima.de/measures).** Zu den Quellen und den Kriterien zur Auswahl der Maßnahmen kannst du [hier lesen](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Kriterien-f%C3%BCr-die-Auswahl-der-Ma%C3%9Fnahmen-zur-Bewertung).
 
 Eine Mitarbeit von Personen aus Politik und Verwaltung ist durchaus möglich. Dabei ist zu beachten, dass diese Personen nicht allein bei der Bewertung entscheiden. Es sollen dadurch Inteessenskonflikte vermieden werden und die Glaubwürdigkeit der Bewertung negativ beeinflussen.
 Im konkreten Fall kann die Mitarbeit der Klimamanagerin, des Klimamanagers einen wertvollen Beitrag für die Arbeit des Lokalteams leisten und gleichzeitig die Arbeit der Klimamanagerin, des Klimamanagers unterstützen.
@@ -25,13 +25,13 @@ Die Rollen sind an das SLK!-Team zu spiegeln, damit eine ungestörte Kommunikati
 Lokalteams sind aufgerufen, in Netzwerken und aus bestehenden Organisationen heraus zu agieren. Ein autarkes Arbeiten, unabhängig von anderen Gruppen oder Organisationen, ist nicht anzustreben.
 Eine Stadt.Land.Klima!-Initiative oder -Projektgruppe innerhalb einer Fußballmannschaft, einer sozialen Einrichtung, einer Schulklasse, sind denk- und wünschenswert. 
 
-Weitere Tipps zum [[Aufbau eines Lokalteams/Community]]
+Weitere Tipps: [[Wie gründet man ein Lokalteam?]]
 
 ## Rechtliches
 Die Lokalteams sind kein Bestandteil des Trägerverein Stadt.Land.Klima! e. V. Die Lokalteams agieren selbstständig.
 
 ## Weiterführende Links
-[[Aufbau eines Lokalteams/Community]]
+[[Wie gründet man ein Lokalteam?]]
 
 [[Das Gesicht eines Lokalteams]]
 
