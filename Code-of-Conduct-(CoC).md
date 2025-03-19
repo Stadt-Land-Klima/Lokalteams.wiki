@@ -1,7 +1,6 @@
-## Selbstverständnis / CoC
 Arbeitsstand: Der hier veröffentliche Code of Conduct noch nicht final beschlossen.
 
-### Was bedeutet unser Selbstverständnis?
+### Was bedeutet unser Selbstverständnis/Code of Conduct (CoC)?
 Das Selbstverständnis ist unser Verhaltenskodex für alles, was im Kontext von SLK passiert, d.h.:
 - Entwicklung, Umsetzung, Pflege und Betreuung des Portals und des Netzwerks SLK
 - Nutzung des Rankings, unserer Website/Portal
