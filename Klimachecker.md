@@ -10,6 +10,8 @@ Die Mitglieder eines [Lokalteams](Was-ist-ein-Lokalteam?) sind Klimachecker!
 
 [[Wie gründet man ein Lokalteam?]]
 
+[[Das Gesicht eines Lokalteams]]
+
 [[Über Stadt.Land.Klima!]]
 
 [[Mitmachen bei Stadt.Land.Klima!]]
