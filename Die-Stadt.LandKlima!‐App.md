@@ -1,10 +1,9 @@
 ## Was ist die App?
 
-##   
-\## Wer kann sie nutzen?
+   
+## Wer kann sie nutzen?
 
-##   
 Hinweis auf CoC  
-\## FaQs  
-\## Maßnahmen  
-\[\[Kriterien für die Auswahl der Maßnahmen zur Bewertung\]\]
+## FaQs  
+## Maßnahmen  
+[[Kriterien für die Auswahl der Maßnahmen zur Bewertung]]
