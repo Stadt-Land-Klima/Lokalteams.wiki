@@ -36,15 +36,17 @@ Mit der aktiven Nutzung verpflichtest du dich zur Einhaltung des [[Code of Condu
 ## Wer entwickelt die App?
 Die App wird von Stadt.Land.Klima! e.V. verantwortet. Die Entwicklung wird vom ehrenamtlich arbeitenden Developer-Team verantwortet.
 
-## FaQs
+## FAQs
 
-Wir versuchen einige typische Fragen zu beantworten. Solltest du deine Frage hier nicht finden, oder mit den Antworten nicht klarkommen, dann frage uns [direkt](https://www.stadt-land-klima.de/kontakt).
 ### Was ist das Portal Stadt.Land.Klima!?
 Das Portal Stadt.Land.Klima! bewertet Kommunen anhand eines Maßnahmenkatalogs und zeigt anhand eines Rankings transparent, wie weit sie auf dem Weg der Klimaneutralität sind.
+
 ### Wer/Welche Städte können daran teilnehmen?/Für welche Städte ist 
-Alle Kommunen - vom kleinsten Dorf bis nach Berlin - können teilnehmen. 
+Alle Kommunen - vom kleinsten Dorf bis nach Berlin - können teilnehmen.
+
 ### Warum sollte meine Kommune teilnehmen?
 Viele Kommunen haben noch keine eigenen umfassenden Pläne zur Erreichung von Klimaneutralität entwickelt. Sie tappen oft noch im Dunkeln - da wollen wir ansetzen! das Portal Stadt.Land.Klima! soll zum einen eine Handreichung für die Kommunen bieten, aber auch als externes Monitoring und Attraktivitätsbewertung dienen.
+
 ### Wo finde ich den Maßnahmenkatalog?
 Auf https://www.stadt-land-klima.de/measures kann jede*r den Maßnahmenkatalog einsehen. 
 Eine Kurzübersicht über die 35 Maßnahmen kann hier [heruntergeladen](https://www.stadt-land-klima.de/backend/assets/e474c8ea-de77-4c35-9e19-a85d2b6d9790?download=) werden.
@@ -64,14 +66,16 @@ Weiterhin gibt es in vielen Kommunen Klimamanager:innen mit denen ihr gern zusam
 Aufgeschlossene Kommunen werden erkennen, dass ein gutes Ranking dem Ansehen der Kommune zuträglich ist und die Veröffentlichung im Portal zu mehr Transparenz und Akzeptanz bei den Einwohner:innen beiträgt.
 
 ### Das sind doch so viele Maßnahmen, ist das nicht zu viel für engagierte Bürger:innen/lokale Aktivisti vor allem in kleineren Kommunen?
-Ja, der Maßnahmenkatalog ist mit 35 Maßnahmen groß, ist aber bei weitem nicht umfassend. Zweck von Stadt.Land.Klima ist, dass ein möglichst breites (vollständiges) erstes Bild von der aktuellen Situation eurer Kommune entsteht. Für die Eintragung könnt ihr euch ruhig ein bisschen Zeit nehmen und auch gern unter euch aufteilen. Und: Einmal eingetragen, kann die Checkliste immer wieder schnell aktualisiert werden. 
+Ja, der Maßnahmenkatalog ist mit 35 Maßnahmen groß, ist aber bei weitem nicht umfassend. Zweck von Stadt.Land.Klima ist, dass ein möglichst breites (vollständiges) erstes Bild von der aktuellen Situation eurer Kommune entsteht. 
+
+Für die Eintragung könnt ihr euch ruhig ein bisschen Zeit nehmen und auch gern unter euch aufteilen. Und: Einmal eingetragen, kann die Checkliste immer wieder schnell aktualisiert werden. 
 
 
 ### Aber kleinere Kommunen haben doch gar nicht dieselben personellen und finanziellen Ressourcen wie Großstädte, um Klimaschutzmaßnahmen umzusetzen - das ist doch unfair.
 In unserem Maßnahmenkatalog werden die Unterschiede von kleinen und großen Kommunen zum Großteil berücksichtigt. An einer weiteren Differenzierung arbeiten wir noch. Aber: Je kleiner eine Kommune, desto einfacher sind Maßnahmen oft umzusetzen.
 
 ### Ich bin Teil einer lokalen Umweltschutz-Initiative und bin den Katalog für meine Kommune durchgegangen, kann ich die Daten irgendwie auf der Webseite eintragen?
-Ja! Melde dich bei uns unter[info@stadt-land-klima.de](mailto: info@stadt-land-klima.de) und wir geben dir einen Zugang zur Webseite, damit du dich um die Daten für deine Kommune kümmern kannst.
+Ja, werde dazu [[Klimachecker]]! Melde dich bei uns über info@stadt-land-klima.de und wir geben dir einen Zugang zur Webseite, damit du dich um die Daten für deine Kommune kümmern kannst.
 
 ### Wenn für eine Kommune schon Daten eingetragen wurden und ich helfen will - wie nehme ich Kontakt auf? 
 Schreib uns einfach über info@stadt-land-klima.de und wir stellen den Kontakt zwischen euch her!
@@ -105,14 +109,9 @@ Unsere aktuellen Unkosten (z. B. Domain) werden von Fridays For Future FFF finan
 Um unsere Infrastruktur in Zukunft eigenständig zu betreiben – und perspektivisch auch Veranstaltungen und Unterstützungsangebote für unsere Lokalteams anzubieten – sind wir auf Spenden angewiesen.
 Wir arbeiten aktuell an der Gründung eines gemeinnützigen Vereins zur Verwaltung unserer Finanzen, bis dahin können wir Spenden über den gemeinnützigen Together for Future e.V. annehmen.
 
-### Gibt es ein Handbuch für Lokalteams?
+## Weitere Beiträge
+[[Hinweise zur Recherche]]
 
-Ja, es gibt ein Handbuch. In diesem Handbuch für SLK!-Lokalteams (SLK!-Wiki: [[Home]]) sammeln wir alle Informationen zum Projekt. Dabei legen wir den Fokus auf die Unterstützung der Arbeit in den lokalen Teams.
+[[Hinweise zur Bewertung]]
 
-Von der Gründung eines Lokalteams, über die Organisation, über Recherche-Tipps, Gesprächsvorbereitung mit Politiker:innen und Verwaltung, bis Tipps zum Marketing.
-
-Das Wiki ist noch im Aufbau und wird immer ergänzt. Also wenn du etwas nicht findest, melde dich über [info@stadt-land-klima.de](mailto:info@stadt-land-klima.de). Wenn du Hinweise und Ratschläge für andere Lokalteams hast, dann schreibe einfach am Handbuch mit. Dazu brauchst du nur einen Github- Account.
-https://github.com/Stadt-Land-Klima/Lokalteams/wiki  
-
-## Maßnahmen  
-[[Kriterien für die Auswahl der Maßnahmen zur Bewertung]]
+[[Erfahrungsberichte: Wie kommen wir an Daten?]]
