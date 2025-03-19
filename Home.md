@@ -56,6 +56,6 @@
 
 **12. [[Beispiele und Erfahrungsberichte]]**
 
-**13. [[Unterstützung durch das SLK!‐Team]]
+**13. [[Unterstützung durch das SLK!‐Team]]**
 
 **14. [[Mitarbeit am SLK!-Hanbuch]]**
