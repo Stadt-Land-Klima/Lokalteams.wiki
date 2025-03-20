@@ -1,4 +1,4 @@
-Die Mitglieder eines [Lokalteams](/Was-ist-ein-Lokalteam?) sind Klimachecker!
+Die Mitglieder eines [Lokalteams](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Was-ist-ein-Lokalteam%3F) sind Klimachecker!
 
 **Die Mitglieder eines SLK!-Lokalteams verpflichten sich zur Einhaltung des [[Code of Conduct (CoC)]].**
 
