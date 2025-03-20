@@ -5,7 +5,7 @@ Die Mitglieder eines Lokalteams sind [[Klimachecker]]!
 
 **Die Mitglieder eines SLK!-Lokalteams verpflichten sich zur Einhaltung des [[Code of Conduct (CoC)]].**
 
-**Das Wichtigste ist das Interesse und da Engagement für den kommunalen Klimaschutz, oder für bestimmte [Maßnahmen](https://www.stadt-land-klima.de/measures).** Zu den Quellen und den Kriterien zur Auswahl der Maßnahmen kannst du [hier lesen](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Kriterien-f%C3%BCr-die-Auswahl-der-Ma%C3%9Fnahmen-zur-Bewertung).
+**Das Wichtigste ist das Interesse und das Engagement für den kommunalen Klimaschutz, oder für bestimmte [Maßnahmen](https://www.stadt-land-klima.de/measures).** Zu den Quellen und den Kriterien zur Auswahl der Maßnahmen kannst du [hier lesen](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Kriterien-f%C3%BCr-die-Auswahl-der-Ma%C3%9Fnahmen-zur-Bewertung).
 
 Eine Mitarbeit von Personen aus Politik und Verwaltung ist durchaus möglich. Dabei ist zu beachten, dass diese Personen nicht allein bei der Bewertung entscheiden. Es sollen dadurch Inteessenskonflikte vermieden werden und die Glaubwürdigkeit der Bewertung negativ beeinflussen.
 Im konkreten Fall kann die Mitarbeit der Klimamanagerin, des Klimamanagers einen wertvollen Beitrag für die Arbeit des Lokalteams leisten und gleichzeitig die Arbeit der Klimamanagerin, des Klimamanagers unterstützen.
