@@ -31,4 +31,4 @@ Die Themen:
 *   Erfahrungen mit der Bewertung von Berlin
 *   ausgiebige Fragerunde, da auss unseren Erfahrungen die Anzahl der Teilnehmenden überschaubar ist
 
-Um aktuelle Informationen zum Onboarding zu bekommen, kannst du auch unseren \[Signal-Onboarding-Channel\](https://signal.group/#CjQKIDQkS9gXKsJ2___PMx7o5PvZLUfXE08E3qCHgZkwhLCSEhBlFaUyfVslc21SMZhFVgfE) nutzen.
+Um aktuelle Informationen zum Onboarding zu bekommen, kannst du auch unseren [Signal-Onboarding-Channel](https://signal.group/#CjQKIDQkS9gXKsJ2___PMx7o5PvZLUfXE08E3qCHgZkwhLCSEhBlFaUyfVslc21SMZhFVgfE) nutzen.
