@@ -101,7 +101,13 @@ und besonders wichtig
 * **du bleibst immer freundlich, zuvorkommend, zugänglich und sachlich.**
 
 ### Einschub Fragetechnik
-Wenn du einige Punkte in der [[Fragetechnik]] beherrschst, kannst du eine gewisse Führung im Gespräch übernehmen
+Wenn du einige Punkte in der [[Fragetechnik]] beherrschst, kannst du eine gewisse Führung im Gespräch übernehmen.
+### Basics für Gespräche
+Zur Unterstützung haben die Psychologists For Future einen kommunikationspsychologisch fundierten [Spickzettel für Aktive](https://www.psy4f.org/wp-content/uploads/2023/08/PsyFF-Spickzettel-fuer-Aktive-Nr-1-Basics-fuer-Gespraeche.pdf) zum Thema „Basics für Gespräche“ erstellt. Der Spickzettel ist in einem solchen Format angelegt, dass er ideal auf dem Smartphone gelesen werden kann.
+
+Weiterhin haben sie einen umfangreichen [Leitfaden für Gespräche mit Politiker*innen](https://www.psy4f.org/wp-content/uploads/2024/09/Kurz-Leitfaden-fuer-Gespraeche-mit-PolitikerInnen.pdf) zusammengestellt.
+
+
 
 ### Klare Gesprächsziele
 Diese Punkte sollten am Ende des Gesprächs geklärt sein:
