@@ -28,3 +28,8 @@ Eine Auswahl an regionale Crowdfunding-Plattformen:
    Crowdfunding für Baden-Württemberg https://www.baden-wuerttemberg-crowd.de/
 * **99 Funken:**
    Crowdfunding-Plattform für regionale Projekte https://www.99funken.de/
+
+### Ratgeber Crowdfounding
+* [Upload-Magazin: Erfolgsfaktoren für Crowdfunding-Projekte](http://upload-magazin.de/blog/6497-erfolgsfaktoren-fur-crowdfunding-projekte/)
+* [Alexandra Harzer: Erfolgsfaktoren im Crowdfunding](http://www.db-thueringen.de/servlets/DerivateServlet/Derivate-26007/ilm1-2012100176.pdf), kostenlos
+* Institut für Kommunikation in sozialen Medien (ikosom): [Thema Crowdfunding](http://www.ikosom.de/publikationen)
