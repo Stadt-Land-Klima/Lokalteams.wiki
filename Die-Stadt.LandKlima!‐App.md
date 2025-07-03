@@ -82,6 +82,7 @@ Schreib uns einfach über info@stadt-land-klima.de und wir stellen den Kontakt z
 
 ### Wo und wie komme ich an die Informationen, um meine Kommune zu bewerten?
 Ganz einfach: Recherche! Zieht alle Register: Schaut auf der Website eurer Kommune, in den Klimaschutzbericht, den Bericht der Stadtwerke, schaut euch Gemeinderatsbeschlüsse und den Haushalt eurer Kommune an. Wenn ihr nicht fündig werdet, klingelt bei eurer Stadtverwaltung durch und fragt nach. 
+
 Bei allen Maßnahmen geben wir Hinweise, wo die entsprechenden Daten zu finden sind.
 
 Ein Hinweis: Bitte nutzt für die Recherche im Internet alternative Suchmaschinen, z. B. https://www.ecosia.org/
@@ -100,8 +101,9 @@ Im Backend sind unter dem Ordner Dateien/public Logos und Sharepics zur freien V
 PDFs stehen ebenfalls zum Download bereit.
 
 ### Welche Hashtags benutzt ihr? 
-Wir nutzen folgende Hashtag #stadtlandklima #kommunalerklimaschutz
-Unsere Absender-Hashtags sind #fridaysforfuture #engineersforfuture und #creativesforfuture
+Wir nutzen folgende Hashtag **#stadtlandklima #kommunalerklimaschutz**
+
+Unsere Absender-Hashtags sind **#fridaysforfuture #engineersforfuture** und **#creativesforfuture**
 
 ### Wie finanziert sich das Projekt?
 Das Projekt wird komplett ehrenamtlich betrieben, d.h. keine beteiligte Person erhält ein Gehalt oder Aufwandsentschädigungen für ihr Engagement bei Stadt.Land.Klima!
