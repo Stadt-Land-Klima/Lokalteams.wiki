@@ -107,7 +107,8 @@ Unsere Absender-Hashtags sind **#fridaysforfuture #engineersforfuture** und **#c
 
 ### Wie finanziert sich das Projekt?
 Das Projekt wird komplett ehrenamtlich betrieben, d.h. keine beteiligte Person erhält ein Gehalt oder Aufwandsentschädigungen für ihr Engagement bei Stadt.Land.Klima!
-Unsere aktuellen Unkosten (z. B. Domain) werden von Fridays For Future FFF finanziert, wo wir als Projektgruppe ein Budget von insgesamt 1000 € haben.
+Unsere aktuellen (2025) Unkosten (z. B. Domain) werden von Fridays For Future FFF finanziert, wo wir als Projektgruppe ein Budget von insgesamt 1000 € haben.
+
 Um unsere Infrastruktur in Zukunft eigenständig zu betreiben – und perspektivisch auch Veranstaltungen und Unterstützungsangebote für unsere Lokalteams anzubieten – sind wir auf Spenden angewiesen.
 Wir arbeiten aktuell an der Gründung eines gemeinnützigen Vereins zur Verwaltung unserer Finanzen, bis dahin können wir Spenden über den gemeinnützigen Together for Future e.V. annehmen.
 
