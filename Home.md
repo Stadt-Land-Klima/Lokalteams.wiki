@@ -45,7 +45,7 @@
 * [Nachbereitung](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Wie-spreche-ich-mit-der-Politik-und-Verwaltung%3F#nachbereitung)
 * [[Argumentationshilfen]]
 * [Anschriften der Gemeinde- und Stadtverwaltungen](https://www.statistikportal.de/de/veroeffentlichungen/anschriftenverzeichnis)
-* [Förderung für Kommunen]()
+* [Förderung für Kommunen](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/F%C3%B6rderungen-f%C3%BCr-Kommunen)
 
 **10. [[Wie arbeite man mit der Presse?]]**
 * lokale Presse
