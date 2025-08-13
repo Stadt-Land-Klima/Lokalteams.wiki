@@ -23,3 +23,7 @@ Das [Community Canvas](https://community-canvas.org/) hilf Gemeinschaften strate
 Es gibt umfangreiche Dokumente (auch in Deutsch) zum [Download](https://community-canvas.org/translations#german).
 
 <img width="330" alt="grafik" src="https://github.com/user-attachments/assets/138d25dc-df91-44d8-902a-e1663dfe4bdf" />
+
+Weiterführende Literatur:
+
+[Handbuch Community Organizing | Theorie und Praxis in Deutschland](https://www.mitarbeit.de/publikationen/shop/handbuch_community_organizing/)
