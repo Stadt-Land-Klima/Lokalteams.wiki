@@ -58,7 +58,7 @@
 **12. [[Beispiele und Erfahrungsberichte]]**
 
 **13. [[Unterstützung durch das SLK!‐Team]]**
-* Argumentation gegenüber skeptischen Fragen zum Ranking
+* [Argumentation gegenüber skeptischen Fragen zum Ranking](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Argumentation-gegen%C3%BCber-skeptischen-Fragen-zum-Ranking)
 
 **14. [[Einführung ins Backend]](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Einf%C3%BChrung-ins-Backend)**
 * [Rollen](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Einf%C3%BChrung-ins-Backend#rollen)
