@@ -39,7 +39,9 @@ Die Lokalteams sind kein Bestandteil des Trägerverein Stadt.Land.Klima! e. V. D
 
 [[Unterstützung durch das SLK!‐Team]]
 
+## Literatur
 
+[Leitfaden: Lokale Engagementstrategien entwickeln](https://www.fes.de/kommunalakademie/artikelseite-kommunalakademie/leitfaden-lokale-engagementstrategien-entwickeln)
 
 
 
