@@ -9,6 +9,7 @@
 * [Organisation](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Was-ist-ein-Lokalteam%3F#organisation)
    * [Zusammenarbeit mit vorhandenen lokalen (Klima-)Gruppen, Initiativen, Vereinen](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Was-ist-ein-Lokalteam%3F#zusammenarbeit-mit-vorhandenen-lokalen-klima-gruppen-initiativen-vereinen)
    * [Rechtliches](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Was-ist-ein-Lokalteam%3F#rechtliches)
+   * [Literatur](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Was-ist-ein-Lokalteam%3F#literatur)
    
 
 **4. [[Wie gründet man ein Lokalteam?]]**
