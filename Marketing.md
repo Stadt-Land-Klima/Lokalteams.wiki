@@ -30,7 +30,7 @@ Beide Schriften sind unter freier Lizenz verfügbar. (Download: [Roboto Condense
 
 
 ## Kommunikation Ranking
-Im folgenden sind zwei Beispiele für die Kommunikation des Rankings der Kommune angeführt.
+Im Folgenden sind zwei Beispiele für die Kommunikation des Rankings der Kommune angeführt.
 
 **Spinnendiagramm**
 Über einen Screenshot erhältst du ein Bild das den Überblick über den Stand der Klimaschutzmaßnahmen in deiner Kommune zeigt.
@@ -48,9 +48,15 @@ Plakat
 
 **Maßnahmenliste**
 
-Mit der Maßnahmenliste in der Hand (Ausdruck) oder der flexiblen, weil unterschiedlich sortierbaren Tabelle hat man eine hervorragenden Grundlage über das Erreichte und noch Ausstehende zu argumentieren.
+Mit der Maßnahmenliste in der Hand (PDF-Ausdruck) oder der flexiblen, weil unterschiedlich sortierbaren Tabelle hat man eine hervorragende Grundlage über das Erreichte und noch Ausstehende zu argumentieren.
 
 <img width="400" alt="grafik" src="https://github.com/user-attachments/assets/8607f86b-63c5-4146-85a4-6035e1f0b5dc" />
+
+Die flexible EXCEL-Liste kannst du dir über einen CSV-Export aller Maßnahmen im Backend erzeugen. 
+
+**Erfolgsprojekte**
+
+Neben dem Ranking zeigen wir in der Rubrik [Erfolgsprojekte](https://www.stadt-land-klima.de/projects) konkrete Beispiele aus Kommunen, die bestimmte Maßnahmen bereits erfolgreich umgesetzt haben. Die Projekte eignen sich fantastisch für Pressearbeit, Social Media und Gespräche mit Politik und Verwaltung.
 
 ---
 Wenn du Unterstützung brauchst: [info@stadt-land-klima.de](mailto:info@stadt-land-klima.de)
