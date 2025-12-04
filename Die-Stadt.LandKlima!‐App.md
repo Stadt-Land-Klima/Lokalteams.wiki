@@ -49,7 +49,7 @@ Viele Kommunen haben noch keine eigenen umfassenden Pläne zur Erreichung von Kl
 
 ### Wo finde ich den Maßnahmenkatalog?
 Auf https://www.stadt-land-klima.de/measures kann jede*r den Maßnahmenkatalog einsehen. 
-Eine Kurzübersicht über die Maßnahmen kann hier [heruntergeladen](https://www.stadt-land-klima.de/backend/assets/e474c8ea-de77-4c35-9e19-a85d2b6d9790?download=) werden.
+Eine Kurzübersicht über die Maßnahmen kann hier [heruntergeladen](https://www.stadt-land-klima.de/backend/assets/c95acd66-d52e-44dd-9ba6-6fb408b67627) werden.
 
 [[Kriterien für die Auswahl der Maßnahmen zur Bewertung]]
 
@@ -66,7 +66,7 @@ Weiterhin gibt es in vielen Kommunen Klimamanager:innen mit denen ihr gern zusam
 Aufgeschlossene Kommunen werden erkennen, dass ein gutes Ranking dem Ansehen der Kommune zuträglich ist und die Veröffentlichung im Portal zu mehr Transparenz und Akzeptanz bei den Einwohner:innen beiträgt.
 
 ### Das sind doch so viele Maßnahmen, ist das nicht zu viel für engagierte Bürger:innen/lokale Aktivisti vor allem in kleineren Kommunen?
-Ja, der Maßnahmenkatalog ist mit 35 Maßnahmen groß, ist aber bei weitem nicht umfassend. Zweck von Stadt.Land.Klima ist, dass ein möglichst breites (vollständiges) erstes Bild von der aktuellen Situation eurer Kommune entsteht. 
+Ja, der Maßnahmenkatalog ist mit 37 Maßnahmen groß, ist aber bei weitem nicht umfassend. Zweck von Stadt.Land.Klima ist, dass ein möglichst breites (vollständiges) erstes Bild von der aktuellen Situation eurer Kommune entsteht. 
 
 Für die Eintragung könnt ihr euch ruhig ein bisschen Zeit nehmen und auch gern unter euch aufteilen. Und: Einmal eingetragen, kann die Checkliste immer wieder schnell aktualisiert werden. 
 
@@ -90,7 +90,9 @@ Wo kann ich sehen, welche Kommunen wie weit sind?
 Wir haben auf der Webseite eine Rankingliste, auf der du sehen kannst, welche Kommunen schon teilnehmen und wie weit sie bisher mit den Maßnahmen sind.
 
 ### Kann ich die Ergebnisse meiner Kommune mit nach Hause nehmen?
-Wir arbeiten an einer Zusammenfassung des aktuellen Stands deiner Kommune. Die kannst du als PDF herunterladen, oder wenn notwendig sogar ausdrucken und zur Unterstützung deiner Arbeit nutzen. (Stand April 2025)
+Eine Zusammenfassung des aktuellen Stands deiner Kommune kannst du als PDF herunterladen, oder wenn notwendig sogar ausdrucken und zur Unterstützung deiner Arbeit nutzen.
+
+![screenshot-pdf_anzeigen](https://github.com/user-attachments/assets/3ef04768-30d7-4e8c-9147-0a6ee7c9003c)
 
 ### Darf ich das Logo und die Farben verwenden und verändern? 
 Das Logo und das Corporate Design kannst du selbstverständlich verwenden. Es sollte aber immer im Sinne von Stadt.Land.Klima! eingesetzt werden. Bitte verändere die Farben, die Größenverhältnisse  und die Symmetrie im Logo nicht.
