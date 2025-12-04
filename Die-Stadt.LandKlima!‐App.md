@@ -49,7 +49,7 @@ Viele Kommunen haben noch keine eigenen umfassenden Pläne zur Erreichung von Kl
 
 ### Wo finde ich den Maßnahmenkatalog?
 Auf https://www.stadt-land-klima.de/measures kann jede*r den Maßnahmenkatalog einsehen. 
-Eine Kurzübersicht über die 35 Maßnahmen kann hier [heruntergeladen](https://www.stadt-land-klima.de/backend/assets/e474c8ea-de77-4c35-9e19-a85d2b6d9790?download=) werden.
+Eine Kurzübersicht über die Maßnahmen kann hier [heruntergeladen](https://www.stadt-land-klima.de/backend/assets/e474c8ea-de77-4c35-9e19-a85d2b6d9790?download=) werden.
 
 [[Kriterien für die Auswahl der Maßnahmen zur Bewertung]]
 
