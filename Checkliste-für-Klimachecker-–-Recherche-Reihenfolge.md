@@ -4,11 +4,13 @@ Bei der Recherche die Maßnahme stumpf runterrattern ist keine gute Vorgehenswei
 
 Wir empfehlen, die Bearbeitung in Wellen zu organisieren – entlang der Stellen, deren Seiten du sowieso durchsuchen musst. Das spart dir Dopplung, weil viele Dokumente gleich mehrere Maßnahmen „mitbedienen“.
 
-Die nachfolgende Checkliste ist in 6 Bearbeitungs-Wellen gegliedert. Es beginnt mit der Recherche zu den Querschnitt- und Pflichtaufgaben der Kommune, danach werden von dir zu den Sektoren recherchiert.
+Die nachfolgende Checkliste ist in 6 Bearbeitungs-Wellen gegliedert. Es beginnt mit der Recherche zu den Querschnitt- und Pflichtaufgaben der Kommune, danach werden von dir zu den Sektoren recherchiert. (Diese Checkliste gibt es auch als PDF-Formular zum abhaken:
+[SLK!-Checkliste-Klimacheck.pdf](https://github.com/user-attachments/files/23965222/SLK.-Checkliste-Klimacheck.pdf))
 
 Du arbeitest in Wellen durch die Maßnahmen, nicht Maßnahme für Maßnahme durcheinander – so nutzt du jede von dir recherchierte Quelle für mehrere Maßnahmen. **Weiterhin gilt:** Wo nichts zu finden ist, bleibt die Maßnahme offen/0 – das ist kein Fehler, sondern ein Ergebnis.
 
 ## Checkliste für Klimachecker:innen (Recherche-Reihenfolge)
+(Download als PDF-Formular)
 
 ### 1\. Querschnittsaufgaben & Steuerungsinstrumente der Kommune
 
