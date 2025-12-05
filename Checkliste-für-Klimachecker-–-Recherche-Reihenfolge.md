@@ -35,8 +35,8 @@ Du arbeitest in Wellen durch die Maßnahmen, nicht Maßnahme für Maßnahme durc
 
 ### 3\. Energie & Stadtwerke
 
-   • EN\_01 Freiflächen-PV (Daten über \[SLK!-Statistik-Seite\]\<https://www.stadt-land-klima.de/stats\> für jede Kommune abrufbar)  
-   • EN\_02 Windkraftanlagen/-parks Daten über \[SLK!-Statistik-Seite\]\<https://www.stadt-land-klima.de/stats\> für jede Kommune abrufbar)  
+   • EN\_01 Freiflächen-PV (Daten über [SLK!-Statistik-Seite](https://www.stadt-land-klima.de/stats) für jede Kommune abrufbar)  
+   • EN\_02 Windkraftanlagen/-parks (Daten über [SLK!-Statistik-Seite](https://www.stadt-land-klima.de/stats) für jede Kommune abrufbar)  
    • EN\_03 Beratungsangebote Energiewende  
    • EN\_05 Förderung Balkonsolar  
    • EN\_06 Kein Greenwashing für Gas  
@@ -49,11 +49,11 @@ Du arbeitest in Wellen durch die Maßnahmen, nicht Maßnahme für Maßnahme durc
 
 ### 4\. Verkehr & Mobilität
 
-   • VK\_05 ÖPNV-Ausbau Daten über \[SLK!-Statistik-Seite\]\<https://www.stadt-land-klima.de/stats\> für jede Kommune abrufbar)  
+   • VK\_05 ÖPNV-Ausbau (Daten über [SLK!-Statistik-Seite](https://www.stadt-land-klima.de/stats) für jede Kommune abrufbar)  
    • VK\_08 Elektrifizierung ÖPNV  
-   • VK\_01 E-Ladesäulen Daten über \[SLK!-Statistik-Seite\]\<https://www.stadt-land-klima.de/stats\> für jede Kommune abrufbar)  
+   • VK\_01 E-Ladesäulen (Daten über [SLK!-Statistik-Seite](https://www.stadt-land-klima.de/stats) für jede Kommune abrufbar)  
    • VK\_03 Bike and Ride  
-   • VK\_16 Radwege Daten über \[SLK!-Statistik-Seite\]\<https://www.stadt-land-klima.de/stats\> für jede Kommune abrufbar)  
+   • VK\_16 Radwege (Daten über [SLK!-Statistik-Seite](https://www.stadt-land-klima.de/stats) für jede Kommune abrufbar)  
    • VK\_20 Mängelerfassung Radwege  
    • VK\_04 30/30-Ziel Parkplätze → Aufenthaltsflächen/Grün  
    • VK\_06 Carsharing  
