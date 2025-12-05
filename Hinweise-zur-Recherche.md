@@ -30,6 +30,13 @@ Es gibt verschiedene Vorgehensweise bei der Recherche:
 * In der Gruppe: Man trifft sich und recherchiert gemeinsam Maßnahme für Maßnahme. Nach jeder Maßnahmenrecherche bewertet man den erreichten Stand.
 * Einzelrecherche: Die verschiedenen Maßnahmen werden an die Mitglieder des Lokalteams nach Kompetenz und/oder Sektoren aufgeteilt. In der Gruppe entscheidet ihr ob die Maßnahme gleich bewertet wird oder die Bewertung erst in der Gruppe gemacht wird.
 
+### Wo fange ich am Besten an?
+Bei der Recherche die Maßnahme stumpf von 1 bis 37 runterrattern ist keine gute Strategie. Wir empfehlen die Bearbeitung in Wellen zu organisieren – entlang der Stellen, deren Seiten du sowieso durchsuchen musst.
+Das spart dir Dopplung, weil viele Dokumente gleich mehrere Maßnahmen „mitbedienen“.
+
+Beginn mit dem Bereich, der dir die meisten Informationen liefert und dir einen Überblick über deine Kommune gibt: Querschnitt & Governance. Das sind die meisten Maßnahmen im Sektor Klimaschutzmanagement & Verwaltung ergänzt durch die Maßnahme LNE_08 Klimaanpassungskonzept.
+
+Bitte nutze die [[Checkliste für Klimachecker – Recherche-Reihenfolge]]
 
 [[Erfahrungsberichte: Wie kommen wir an Daten?]]
 
