@@ -1,6 +1,6 @@
-*Bitte beachte, das ist die **Selbstauskunft von ChatGPT**, Version GPT-5.1, Stand 4.12.2025! 
+*Bitte beachte, das ist die **Selbstauskunft von ChatGPT**, Version GPT-5.1, Stand 4.12.2025!*
 
-<span style="color:green">Diese Angaben (Selbstauskunft) sind von Stadt.Land.Klima! nicht zu überprüfen.*</span>
+*Diese Angaben (Selbstauskunft) sind von Stadt.Land.Klima! nicht zu überprüfen.*
 
 > ChatGPT ist eine ein Large Language Model des US-amerikanischen Software­unternehmens OpenAI.
 > bq. »Die Nutzung des Chatbots birgt aus datenschutzrechtlicher Sicht erhebliche Herausforderungen. Das Hauptproblem liegt in der Datenverarbeitung durch den US-amerikanischen Betreiber OpenAI und der damit verbundenen Intransparenz, die oft als „Blackbox-Effekt“ bezeichnet wird.« ("Quelle":https://www.datenschutz.org/chatgpt/)
@@ -26,50 +26,50 @@ Ziel ist Transparenz: Wofür ist das Tool gedacht, wofür nicht, und wer trägt 
 ### 2. Was ChatGPT für Klimachecker leisten kann
 #### 2.1 Maßnahmenkatalog & Kriterien erklären
 ChatGPT kann helfen,
-    • Maßnahmen in einfacher Sprache zu erklären,
-    • Unterschiede zwischen 0 / 0,25 / 0,5 / 0,75 / 1,0 greifbar zu machen,
-    • zu klären, was z.B. „Planung“, „Pilot“ und „umgesetzt“ im Sinne des Katalogs bedeutet.
+* Maßnahmen in einfacher Sprache zu erklären,
+* Unterschiede zwischen 0 / 0,25 / 0,5 / 0,75 / 1,0 greifbar zu machen,
+* zu klären, was z.B. „Planung“, „Pilot“ und „umgesetzt“ im Sinne des Katalogs bedeutet.
 
 > **Beispiel:**
 > „Ich bin Klimachecker bei Stadt.Land.Klima. Bitte erkläre mir die Maßnahme GW_05 Kommunale Wärmeplanung so, dass ich weiß, welche Dokumente ich in meiner Kommune suchen muss.“
 
 #### 2.2 Recherche strukturieren
 ChatGPT kann keine verschlossenen Datenbanken öffnen, aber es kann helfen,
-    • sinnvolle Suchbegriffe für Ratsinfosystem, Stadt-Website, Stadtwerke, Entsorger etc. zu finden,
-    • mögliche Ansprechpartner:innen in Verwaltung, Politik, Unternehmen, Zivilgesellschaft zu benennen,
-    • Leitfragen für Gespräche und E-Mails zu formulieren.
+* sinnvolle Suchbegriffe für Ratsinfosystem, Stadt-Website, Stadtwerke, Entsorger etc. zu finden,
+* mögliche Ansprechpartner:innen in Verwaltung, Politik, Unternehmen, Zivilgesellschaft zu benennen,
+* Leitfragen für Gespräche und E-Mails zu formulieren.
 > Beispiel:
 > „Ich bewerte Stadt X bei KV_07 Klimarelevanzprüfung. Welche Begriffe sollte ich im Ratsinfosystem und in den Vorlagen suchen?“
 
 #### 2.3 Gefundene Informationen einordnen
 Wenn Klimachecker Textauszüge oder Links mitbringen, kann ChatGPT:
-    • lange Texte zusammenfassen,
-    • die wichtigsten Passagen für eine Maßnahme herausziehen,
-    • eine Einschätzung geben, ob das eher nach 0 / 0,25 / 0,5 / 0,75 / 1,0 aussieht – orientiert an eurer Kataloglogik.
+* lange Texte zusammenfassen,
+* die wichtigsten Passagen für eine Maßnahme herausziehen,
+* eine Einschätzung geben, ob das eher nach 0 / 0,25 / 0,5 / 0,75 / 1,0 aussieht – orientiert an eurer Bewertungslogik.
 
-Die Entscheidung bleibt immer bei den Menschen im Projekt.
+**Die Entscheidung bleibt immer bei den Menschen im Projekt.**
 
 #### 2.4 Begründungstexte formulieren
 Aus Stichpunkten oder Notizen kann ChatGPT:
-    • kurze, sachliche Begründungstexte formulieren,
-    • im Stil, der später im Portal lesbar sein soll (keine direkte Ansprache, klar, knapp).
+* kurze, sachliche Begründungstexte formulieren,
+* im Stil, der später im Portal lesbar sein soll (keine direkte Ansprache, klar, knapp).
 
 > Beispiel:
 > „Für Stadt Y habe ich bei EN_05 Balkonsolar 0,5 vergeben. Hier sind meine Stichpunkte: […] Bitte mach daraus 2–4 Sätze Begründung, neutral, ohne direkte Ansprache.“
 
 #### 2.5 E-Mails, Anfragen, Gesprächsleitfäden
 ChatGPT kann helfen bei:
-    • freundlich formulierten Anfragen an Ämter, Stadtwerke, Fraktionen,
-    • Gesprächsleitfäden für Termine mit Verwaltung/Politik,
-    • kurzen Infotexten für Lokalteam-Kommunikation.
+* freundlich formulierten Anfragen an Ämter, Stadtwerke, Fraktionen,
+* Gesprächsleitfäden für Termine mit Verwaltung/Politik,
+* kurzen Infotexten für Lokalteam-Kommunikation.
 
 #### 2.6 Kalibrierung & „Zweitmeinung“
 Wenn Klimachecker unsicher sind, kann ChatGPT als „zweiter Blick“ dienen:
-    • Was wurde gefunden?
-    • Welche Stufe fühlt sich passend an?
-    • Passt das zur Logik des Katalogs?
+* Was wurde gefunden?
+* Welche Stufe fühlt sich passend an?
+* Passt das zur Logik des Katalogs?
 
-ChatGPT kann dann eine Einschätzung geben – die Verantwortung für die finale Bewertung bleibt beim Lokalteam und dem Maßnahmenteam.
+**ChatGPT kann dann eine Einschätzung geben – die Verantwortung für die finale Bewertung bleibt beim Lokalteam und dem Maßnahmenteam.**
 
 ### 3. Was ChatGPT NICHT kann
 Damit keine falschen Erwartungen entstehen:
@@ -77,34 +77,34 @@ Damit keine falschen Erwartungen entstehen:
 ChatGPT sieht keine Radwege, Dächer, Kläranlagen, Haltestellen.
 
 Es kennt nur:
-    • öffentlich zugängliche Informationen
-    • und Textausschnitte, die Nutzer:innen hineinkopieren.
+* öffentlich zugängliche Informationen
+* und Textausschnitte, die Nutzer:innen hineinkopieren.
 
 #### 3.2 Keine versteckten Dokumente
 ChatGPT hat keinen Zugang zu:
-    • internen Servern,
-    • passwortgeschützten Ratsinfosystemen,
-    • nicht veröffentlichten Dokumenten.
+* internen Servern,
+* passwortgeschützten Ratsinfosystemen,
+* nicht veröffentlichten Dokumenten.
 
 Alles, was in die Bewertung einfließt, muss durch Klimachecker recherchiert und ggf. von der Kommune bereitgestellt werden.
 
 #### 3.3 Keine verbindliche Entscheidung
 ChatGPT kann Vorschläge machen, aber nicht:
-    • verbindlich festlegen, welche Punktzahl eine Kommune erhält,
-    • über Streitfälle entscheiden,
-    • Bewertungsregeln definieren.
+* verbindlich festlegen, welche Punktzahl eine Kommune erhält,
+* über Streitfälle entscheiden,
+* Bewertungsregeln definieren.
 
 Diese Verantwortung liegt bei:
-    • dem jeweiligen Lokalteam,
-    • dem Stadt.Land.Klima!-Maßnahmenteam,
-    • der gemeinsamen Abstimmung im Projekt.
+* dem jeweiligen Lokalteam,
+* dem Stadt.Land.Klima!-Maßnahmenteam,
+* der gemeinsamen Abstimmung im Projekt.
 
 #### 3.4 Keine Rechtsberatung
 ChatGPT kann helfen, Formulierungen in Gesetzen, Satzungen oder Beschlüssen zu verstehen.
 
 Es kann nicht:
-    • juristisch verbindliche Auskünfte geben,
-    • Rechtsberatung ersetzen.
+* juristisch verbindliche Auskünfte geben,
+* Rechtsberatung ersetzen.
 
 Bei rechtlich sensiblen Fragen entscheidet immer die menschliche Seite.
 
@@ -118,12 +118,12 @@ Im Zweifel gilt:
 ### 4. Rolle der Klimachecker und des Maßnahmenteams
 #### ChatGPT ist ein Werkzeug – die Verantwortung liegt bei den Menschen im Projekt.
 
-    • Klimachecker bringen lokales Wissen, Recherchearbeit und Kontextverständnis ein.
-    • Das Maßnahmenteam definiert Kriterien, Bewertungslogik und unterstützt bei Zweifelsfällen.
-    • ChatGPT hilft, Informationen zu sortieren, zu übersetzen und Texte zu formulieren.
+* Klimachecker bringen lokales Wissen, Recherchearbeit und Kontextverständnis ein.
+* Das Maßnahmenteam definiert Kriterien, Bewertungslogik und unterstützt bei Zweifelsfällen.
+* ChatGPT hilft, Informationen zu sortieren, zu übersetzen und Texte zu formulieren.
 
 #### Wichtig:
-Ein KI-Vorschlag ist kein „Urteil“, sondern eine Arbeitsgrundlage, die geprüft und ggf. angepasst wird.
+Ein KI-Vorschlag ist kein „Urteil“, sondern eine Arbeitsgrundlage, die **geprüft und ggf. angepasst werden muss**.
 
 ### 5. „Ich bin Klimachecker bei Stadt.Land.Klima!“ – was bedeutet das?
 Viele nutzen einen Einstiegssatz wie:
@@ -133,21 +133,20 @@ Viele nutzen einen Einstiegssatz wie:
 Das ist kein geheimer Schalter, der versteckte Funktionen aktiviert.
 
 Aber es hilft der KI:
-    • die Rolle richtig einzuordnen,
-    • sofort im „Kommunal-Klimaschutz“-Modus mitzudenken
-(Maßnahmenkatalog, Scores, Begründungstexte).
+* die Rolle richtig einzuordnen,
+* sofort im „Kommunal-Klimaschutz“-Modus mitzudenken (Maßnahmenkatalog, Scores, Begründungstexte).
 
-Konsequenz:
+#### Konsequenz:
 Die Antworten können gezielter auf Kriterien, Peer-Review und Bewertungslogik eingehen –
 die technischen Möglichkeiten bleiben aber dieselben.
 
 ### 6. Datenschutz & Vorsicht
 Beim Einsatz von ChatGPT sollten Klimachecker darauf achten:
-    • keine sensiblen personenbezogenen Daten zu teilen (z.B. Bewertungen einzelner Mitarbeitender mit Klarnamen),
-    • interne Dokumente nur in Auszügen zu verwenden, wenn unklar ist, ob sie zur Veröffentlichung gedacht sind,
-    • sich immer bewusst zu machen, dass KI ein externes Werkzeug ist, nicht das interne Archiv des Lokalteams.
+* keine sensiblen personenbezogenen Daten zu teilen (z.B. Bewertungen einzelner Mitarbeitender mit Klarnamen),
+* interne Dokumente nur in Auszügen zu verwenden, wenn unklar ist, ob sie zur Veröffentlichung gedacht sind,
+* sich immer bewusst zu machen, dass KI ein externes Werkzeug ist, nicht das interne Archiv des Lokalteams.
 
-Im Zweifel:
+**Im Zweifel:**
 Lieber beschreiben („Beschluss vom 12.03.2023, Inhalt: …“), als ganze vertrauliche Dokumente hineinzukopieren.
 
 ### 7. Merksatz zum Schluss
