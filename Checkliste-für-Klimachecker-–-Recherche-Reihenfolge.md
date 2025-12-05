@@ -77,3 +77,11 @@ Du arbeitest in Wellen durch die Maßnahmen, nicht Maßnahme für Maßnahme durc
    • (LNE\_05 / LNE\_08, falls nötig noch nachkontrollieren)
 
 **Kernquellen:** Landkreis/Landwirtschaftsamt, Öko-/Bio-Modellregion, Ernährungsräte, Kooperationen mit Umlandkommunen.
+
+---
+
+### Anmerkung zu KI-gestützte Recherche
+
+Für die Bewertung des Erfüllungsstands der Maßnahmen in der Kommune, die vorhergegangene Recherche und die dabei eingesetzten Instrumente liegt die Verantwortung ganz allein bei dir und ggf. beim Lokalteam.
+
+Möchtest du oder das Lokalteam KI, wie ChatGPT, als Instrument zur Recherche einsetzen, so empfehlen wir unsere Empfehlungen [**Klimachecker und der Einsatz von ChatGPT**](Klimachecker und der Einsatz von ChatGPT) zu beachten.
