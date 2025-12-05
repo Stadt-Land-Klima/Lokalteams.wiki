@@ -1,7 +1,9 @@
-*Bitte beachte, das ist die **Selbstauskunft von ChatGPT**, Version GPT-5.1, Stand 4.12.2025! Diese Angaben sind von Stadt.Land.Klima! Nicht zu überprüfen.*
+*Bitte beachte, das ist die **Selbstauskunft von ChatGPT**, Version GPT-5.1, Stand 4.12.2025! 
 
-ChatGPT ist eine ein Large Language Model des US-amerikanischen Software­unternehmens OpenAI.
-bq. »Die Nutzung des Chatbots birgt aus datenschutzrechtlicher Sicht erhebliche Herausforderungen. Das Hauptproblem liegt in der Datenverarbeitung durch den US-amerikanischen Betreiber OpenAI und der damit verbundenen Intransparenz, die oft als „Blackbox-Effekt“ bezeichnet wird.« ("Quelle":https://www.datenschutz.org/chatgpt/)
+<span style="color:green">Diese Angaben (Selbstauskunft) sind von Stadt.Land.Klima! nicht zu überprüfen.*</span>
+
+> ChatGPT ist eine ein Large Language Model des US-amerikanischen Software­unternehmens OpenAI.
+> bq. »Die Nutzung des Chatbots birgt aus datenschutzrechtlicher Sicht erhebliche Herausforderungen. Das Hauptproblem liegt in der Datenverarbeitung durch den US-amerikanischen Betreiber OpenAI und der damit verbundenen Intransparenz, die oft als „Blackbox-Effekt“ bezeichnet wird.« ("Quelle":https://www.datenschutz.org/chatgpt/)
 
 ## Klimachecker und der Einsatz von ChatGPT im Stadt.Land.Klima!-Projekt
 Diese Seite erklärt, wie ChatGPT Klimachecker im Stadt.Land.Klima!-Projekt unterstützen kann – und wo die Grenzen liegen.
