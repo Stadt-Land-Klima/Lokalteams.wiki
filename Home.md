@@ -34,6 +34,7 @@
 **7. [[Hinweise zur Recherche]]**
 * [Wie kommen ich an Daten?](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Hinweise-zur-Recherche#wie-kommen-ich-an-daten)
 * [Recherche-Strategie](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Hinweise-zur-Recherche#recherche-strategie)
+* [[Checkliste für Klimachecker – Recherche Reihenfolge]]
 
 **8. [[Hinweise zur Bewertung]]**
 
