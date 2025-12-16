@@ -25,3 +25,12 @@ Sprache ist frei und wir schreiben grundsätzlich niemandem vor, wie sie im Kont
 - Personal der Kommune, Personen aus der (Lokal-)politik und das Klimaschutzmanagement der Stadt dürfen sich in SLK-Lokalteams engagieren und diese unterstützen, aber die Bewertung der Kommune und die öffentliche Kommunikation von SLK-Lokalteams muss von unabhängigen Menschen aus der Zivilgesellschaft durchgeführt werden.
 
 _Stand: 17. Dezember 2023_
+
+### Einsatz von Künstlicher Intelligenz
+Stadt.Land.Klima! steht für einen verantwortungsvollen Einsatz von Künstlicher Intelligenz.
+
+Wir unterstützen den [Code of Conduct Demokratische KI](https://demokratische-ki.de/wp-content/uploads/2025/11/Code-of-Conduct.pdf) und sind Unterzeichner.
+
+Wir verstehen den CoC Demokratische KI als Selbstverpflichtung und Orientierung bei unserer Arbeit und Entwicklung der Web-App. Unsere Partner, unsere Lokalteams und Klimachecker informieren wir über die Verwendung und den Einsatz.
+
+_Stand: 16. Dezember 2025_
