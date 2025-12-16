@@ -1,4 +1,16 @@
-***Bitte beachte, das ist die **Selbstauskunft von ChatGPT**, Version GPT-5.1, Stand 4.12.2025!***
+## Einsatz von Künstlicher Intelligenz
+Stadt.Land.Klima! steht für einen verantwortungsvollen Einsatz von Künstlicher Intelligenz.
+
+Wir unterstützen den [Code of Conduct Demokratische KI](https://demokratische-ki.de/wp-content/uploads/2025/11/Code-of-Conduct.pdf) und sind Unterzeichner.
+
+Wir verstehen den CoC Demokratische KI als Selbstverpflichtung und Orientierung bei unserer Arbeit und Entwicklung der Web-App. Unsere Partner, unsere Lokalteams und Klimachecker informieren wir über die Verwendung und den Einsatz.
+
+_Stand: 16. Dezember 2025_
+
+***
+
+
+***Bitte beachte, das ist der folgende Text die **Selbstauskunft von ChatGPT**, Version GPT-5.1, Stand 4.12.2025!*** ist.
 
 ***Diese Angaben (Selbstauskunft) sind von Stadt.Land.Klima! nicht zu überprüfen.***
 
