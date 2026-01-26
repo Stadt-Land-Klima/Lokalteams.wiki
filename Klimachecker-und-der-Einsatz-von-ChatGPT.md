@@ -57,7 +57,7 @@ ChatGPT kann keine verschlossenen Datenbanken öffnen, aber es kann helfen,
 Wenn Klimachecker Textauszüge oder Links mitbringen, kann ChatGPT:
 * lange Texte zusammenfassen,
 * die wichtigsten Passagen für eine Maßnahme herausziehen,
-* eine Einschätzung geben, ob das eher nach 0 / 0,25 / 0,5 / 0,75 / 1,0 aussieht – orientiert an eurer Bewertungslogik.
+* eine Einschätzung geben, ob das eher nach 0=Rot / 0,25=Orange / 0,5=Gelb / 0,75=Hellgrün / 1,0=(Dunkel-)Grün aussieht – orientiert an der Bewertungslogik.
 
 **Die Entscheidung bleibt immer bei den Menschen im Projekt.**
 
@@ -147,6 +147,9 @@ Das ist kein geheimer Schalter, der versteckte Funktionen aktiviert.
 Aber es hilft der KI:
 * die Rolle richtig einzuordnen,
 * sofort im „Kommunal-Klimaschutz“-Modus mitzudenken (Maßnahmenkatalog, Scores, Begründungstexte).
+
+> Um das KI-Modell richtig anzulernen, können der komplette Maßnahmenkatalog dem modell zur Verfügung gesteellt werden.
+Download (Stand Januar 2026): https://www.stadt-land-klima.de/backend/assets/f730e4ff-4141-48be-a161-71a01a011cb8?
 
 #### Konsequenz:
 Die Antworten können gezielter auf Kriterien, Peer-Review und Bewertungslogik eingehen –
