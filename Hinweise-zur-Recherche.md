@@ -20,6 +20,7 @@ Auch kannst du den alternativen [Ecosia Browser](https://www.ecosia.org/) nutzen
 * In Zusammenarbeit mit der Stadtverwaltung (dem Klimaschutzmanagement)
 * In Zusammenarbeit mit anderen Initiativen, z.B. dem Radentscheid Lüneburg, ADFC Lüneburg, etc.
 * Durch Anfragen an Unternehmen und deren Verbände
+* Fortgeschritten können auch LMM-Tools nutzen: https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Klimachecker-und-der-Einsatz-von-ChatGPT
 
 Nutze  überregionale Ressourcen wie die Agentur für kommunalen Klimaschutz am Deutschen Institut für Urbanistik (Difu). Diese bietet Beratung und Informationen zu Klimaschutzmaßnahmen auf kommunaler Ebene, https://difu.de/projekte/agentur-fuer-kommunalen-klimaschutz:
 * Klimaschutzkonzept der Kommune
