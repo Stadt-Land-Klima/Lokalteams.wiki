@@ -39,7 +39,7 @@ Ziel ist Transparenz: Wofür ist das Tool gedacht, wofür nicht, und wer trägt 
 ### 2.1 Maßnahmenkatalog & Kriterien erklären
 ChatGPT kann helfen,
 * Maßnahmen in einfacher Sprache zu erklären,
-* Unterschiede zwischen 0 / 0,25 / 0,5 / 0,75 / 1,0 greifbar zu machen,
+* Unterschiede zwischen 0=Rot / 0,25=Orange / 0,5=Gelb / 0,75=Hellgrün / 1,0=(Dunkel-)Grün greifbar zu machen,
 * zu klären, was z.B. „Planung“, „Pilot“ und „umgesetzt“ im Sinne des Katalogs bedeutet.
 
 > **Beispiel:**
@@ -57,7 +57,7 @@ ChatGPT kann keine verschlossenen Datenbanken öffnen, aber es kann helfen,
 Wenn Klimachecker Textauszüge oder Links mitbringen, kann ChatGPT:
 * lange Texte zusammenfassen,
 * die wichtigsten Passagen für eine Maßnahme herausziehen,
-* eine Einschätzung geben, ob das eher nach 0=Rot / 0,25=Orange / 0,5=Gelb / 0,75=Hellgrün / 1,0=(Dunkel-)Grün aussieht – orientiert an der Bewertungslogik.
+* eine erste Einschätzung geben, ob das eher nach 0=Rot / 0,25=Orange / 0,5=Gelb / 0,75=Hellgrün / 1,0=(Dunkel-)Grün aussieht – orientiert an der Bewertungslogik.
 
 **Die Entscheidung bleibt immer bei den Menschen im Projekt.**
 
@@ -67,7 +67,7 @@ Aus Stichpunkten oder Notizen kann ChatGPT:
 * im Stil, der später im Portal lesbar sein soll (keine direkte Ansprache, klar, knapp).
 
 > **Beispiel**:
-> „Für Stadt Y habe ich bei EN_05 Balkonsolar 0,5 vergeben. Hier sind meine Stichpunkte: […] Bitte mach daraus 2–4 Sätze Begründung, neutral, ohne direkte Ansprache.“
+> „Für Stadt Y habe ich bei EN_05 Balkonsolar 0,5=Gelb vergeben. Hier sind meine Stichpunkte: […] Bitte mach daraus 2–4 Sätze Begründung, neutral, ohne direkte Ansprache.“
 
 ### 2.5 E-Mails, Anfragen, Gesprächsleitfäden
 ChatGPT kann helfen bei:
@@ -78,6 +78,7 @@ ChatGPT kann helfen bei:
 ### 2.6 Kalibrierung & „Zweitmeinung“
 Wenn Klimachecker unsicher sind, kann ChatGPT als „zweiter Blick“ dienen:
 * Was wurde gefunden?
+* Welche Quellen fehlen?
 * Welche Stufe fühlt sich passend an?
 * Passt das zur Logik des Katalogs?
 
