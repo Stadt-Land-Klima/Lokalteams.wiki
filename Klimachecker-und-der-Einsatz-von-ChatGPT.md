@@ -148,8 +148,8 @@ Aber es hilft der KI:
 * die Rolle richtig einzuordnen,
 * sofort im „Kommunal-Klimaschutz“-Modus mitzudenken (Maßnahmenkatalog, Scores, Begründungstexte).
 
-> Um das KI-Modell richtig anzulernen, können der komplette Maßnahmenkatalog dem modell zur Verfügung gesteellt werden.
-Download (Stand Januar 2026): https://www.stadt-land-klima.de/backend/assets/f730e4ff-4141-48be-a161-71a01a011cb8?
+> Um das KI-Modell richtig anzulernen, kann der komplette Maßnahmenkatalog dem LLM zur Verfügung gestellt werden.
+[Download SLK!-Maßnahmenkatalog, JSON /Stand Januar 2026](https://www.stadt-land-klima.de/backend/assets/f730e4ff-4141-48be-a161-71a01a011cb8)
 
 #### Konsequenz:
 Die Antworten können gezielter auf Kriterien, Peer-Review und Bewertungslogik eingehen –
