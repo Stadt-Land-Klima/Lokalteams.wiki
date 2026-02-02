@@ -39,7 +39,7 @@ Ziel ist Transparenz: Wofür ist das Tool gedacht, wofür nicht, und wer trägt 
 ### 2.1 Maßnahmenkatalog & Kriterien erklären
 ChatGPT kann helfen,
 * Maßnahmen in einfacher Sprache zu erklären,
-* Unterschiede zwischen 0=Rot / 0,25=Orange / 0,5=Gelb / 0,75=Hellgrün / 1,0=(Dunkel-)Grün greifbar zu machen,
+* Unterschiede zwischen 0=Rot / 0,25=Orange / 0,5=Gelb / 0,75=Hellgrün / 1,0=DunkelGrün greifbar zu machen,
 * zu klären, was z.B. „Planung“, „Pilot“ und „umgesetzt“ im Sinne des Katalogs bedeutet.
 
 > **Beispiel:**
@@ -57,7 +57,7 @@ ChatGPT kann keine verschlossenen Datenbanken öffnen, aber es kann helfen,
 Wenn Klimachecker Textauszüge oder Links mitbringen, kann ChatGPT:
 * lange Texte zusammenfassen,
 * die wichtigsten Passagen für eine Maßnahme herausziehen,
-* eine erste Einschätzung geben, ob das eher nach 0=Rot / 0,25=Orange / 0,5=Gelb / 0,75=Hellgrün / 1,0=(Dunkel-)Grün aussieht – orientiert an der Bewertungslogik.
+* eine erste Einschätzung geben, ob das eher nach 0=Rot / 0,25=Orange / 0,5=Gelb / 0,75=Hellgrün / 1,0=Dunkelgrün aussieht – orientiert an der Bewertungslogik.
 
 **Die Entscheidung bleibt immer bei den Menschen im Projekt.**
 
