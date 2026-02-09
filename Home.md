@@ -35,7 +35,7 @@
 * [Wie kommen ich an Daten?](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Hinweise-zur-Recherche#wie-kommen-ich-an-daten)
 * [Recherche-Strategie](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Hinweise-zur-Recherche#recherche-strategie)
 * [[Checkliste für Klimachecker – Recherche Reihenfolge]]
-* [[Klimachecker und der Einsatz von ChatGPT]]
+* [[Klimachecker und der Einsatz von KI‐Chatbots]]
 
 **8. [[Hinweise zur Bewertung]]**
 
