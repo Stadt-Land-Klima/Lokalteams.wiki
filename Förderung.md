@@ -67,4 +67,10 @@ Du bist mit deiner [Kurzvorstellung](https://github.com/Stadt-Land-Klima/Lokalte
 Im Gespräch bist du kein Bittsteller, sondern du hilfst der Stiftung dabei ihre Siftungsaufgabe zu erfüllen.
 Einblick in den modernen Förderprozess gibt die Initiative [weniger ist mehr](https://www.weniger-ist-mehr.org/). [Download der Broschüre](https://arcanum-stiftung.ch/wp-content/uploads/2015/05/Weniger-ist-mehr.pdf)
 
-## Wie geht es weiter?
+Im Handbuch zurück [[Das-liebe-Geld]] oder
+
+weiter [[Crowdfounding:-Ratgeber-und-Plattformen]]
+
+## Literatur
+[Kleine Förderfibel Für Vereine und Verbände im Bereich nachhaltige Entwicklung von Frank Braun](https://renn-netzwerk.de/wp-content/uploads/2_Kleine_Foerderfibel.pdf)
+
