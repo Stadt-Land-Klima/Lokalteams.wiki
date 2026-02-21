@@ -47,11 +47,13 @@ Frage auch nach nichtmonitärer Unterstützung: Sachspenden, Serviceleistungen, 
 Lokale Unternehmen und Handwerker triffst du bei Veranstaltungen der IHK bzw. Handwerkskammer. Sieh dich in deier Kommune um, informiere dich über anders gelagerte Projekte die gefördert werden. Lokale Presseerzeugnisse und dazu gehören auch kostenlose Anzeigeblätter können eine echte Fundgrube sein.
 
 ## Keine Gemeinnützigkeit, was tun?
-Dein Lokalteam ist keine eigene Organisation oder konnte bei keiner andren andocken. Kein Problem. Die [WE AID gGmbH](https://www.we-aid.org/) hilft dir gegebenenfalls weiter.
+Dein Lokalteam ist keine eigene Organisation (Verein oder ähnliches) oder konnte bei keiner andren andocken. Kein Problem. Die [WE AID gGmbH](https://www.we-aid.org/) hilft dir gegebenenfalls weiter. Sie funktioniert als Träger.
 
 »WE AID bietet eine professionelle, gemeinnützige Organisationsstruktur auf Zeit« _(Zitat von der Website)_
 
 Neben vielen Unterstützungsangeboten, bieten sie auch den Empfang von Geld-, Krypto- und Sachspenden an.
+
+Weiterhin gibt es auch Micro-Förderung für ehrenamtliche Engagement für Privatpersonen. Sie können auch bei Vereinsgründung sehr hilfreich sein, da Gebühren anfallen. Manche  Micro-Förderunggen kommen ohne Trägerinstitution aus, manche nicht. (Ein Träger verwaltet nur das Fördergeld.)
 
 ## Fördergespräch
 Du bist mit deiner [Kurzvorstellung](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Das-Gesicht-eines-Lokalteams#kurzvorstellung) schon gut auf ein direktes Gespräch vorbereitet. Bitte schicke keine E-Mails, sondern greife zum Telefon.
