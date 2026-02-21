@@ -1,11 +1,3 @@
-So traurig wie es ist, ohne Moos nicht los.
-
-_Die Umwelt- und Klimazerstörer setzen Milliarden von Euro und Dollar ein, um davon abzulenken und uns zu belügen. Und wir arbeiten ehrenamtlich und zahlen aus der eigenen Tasch._
-
-Aber woher nehmen, wenn nicht stehlen?
-
-Sei dir im Klaren, wofür du Förderung brauchst. Und dann baue deine Strategie zur Fördersuche auf. Es ist völlig normal, dass du mehrere Förderer haben kannst. Es kann bei kleinen Förderer durchaus positiv ankommen, auf schon vorhandene zu verweisen.
-
 ## Welche Arten von Förderungen gibt es?
 ### Projektförderung
 Wenn dein Lokalteam eine konkrete, zeitlich begrenzte Aufgabe umsetzen willst, dann ist die Projektförderung das Richtige. Fokussiere auf die Wirkung deines Projektes. Die Wirkung ist unbedingt mit dem Förderschwerpunkte in Übereinstimmung zu bringen.
