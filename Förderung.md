@@ -31,7 +31,10 @@ Die lohnenswerte Alternative sind kleine lokale Stiftungen und lokalansässige U
 
 Kleine, lokale Stiftungen gibt es mehr als du denkst. Viel von ihnen wirken im Verborgenen. Das bedeutet für dich recherchieren.
 
-Eine einfache Internet-Suche reicht da nicht aus. Mit einer KI-basierte Suche (z. B. über [perplexity](https://www.perplexity.ai/)) nach lokalen Stiftungen und Stiftungsverzeichnisse, erhältst du akzeptable Ergebnisse.
+Eine einfache Internet-Suche reicht da nicht aus. Versuche Förderdatenbanken, wie z. B. die [Förderdatenbank des Bundes](https://www.foerderdatenbank.de/FDB/DE/Home/home.html), für die Suche zu nutzen. Weitere Förderprogramme sind [hier](https://www.deutsche-stiftung-engagement-und-ehrenamt.de/foerderung/abgeschlossene-programme/) aufgelistet.
+
+
+Auch mit einer KI-basierte Suche (z. B. über [Le Chat](https://chat.mistral.ai/)) nach lokalen Stiftungen und Stiftungsverzeichnisse, erhältst du akzeptable Ergebnisse. Bitte beachte dazu unsere Hinweise zu [[Klimachecker-und-der-Einsatz-von-KI‐Chatbots]].
 
 Weiterhin solltest du aufmerksam die Lokalpresse lesen oder dir andere Organisationen in deiner Region anschauen, welche Förderer sie haben.
 
