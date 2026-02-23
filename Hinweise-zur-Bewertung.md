@@ -21,7 +21,7 @@ Im Allgemeinen kann man die Reifegrade etwa wie folgt beschreiben:
 * **Dunkelgrün (1,00) – dauerhaft verankert / vorbildlich abgesichert**
   Die Maßnahme ist **strukturell abgesichert** (z. B. klare Zuständigkeiten, langfristige Finanzierung, verbindliche Standards, Monitoring) und nicht nur “Projekt”, sondern **Daueraufgabe**.
 
-> Merksatz: **Von “Behauptung” zu “Beleg” zu “Dauerbetrieb”.**
+> Merksatz: **Das Netzwerk von Stadt.Land.Klima! steht immer zur Unterstützung bereit.**
 
 ---
 
@@ -85,4 +85,4 @@ Damit keine Unsicherheiten entstehen:
 > Leitprinzip: **Bewertung ist kein Wunschkonzert, sondern eine nachvollziehbare Einordnung.**
 ### Stadt.Land.Klima! führt eine Peer Review durch
 
-Die [Peer Review](https://de.wikipedia.org/wiki/Peer_Review) ist zur Qualitätssicherung gedacht und euer Sicherheitsnetz.
+Die [Peer Review](https://de.wikipedia.org/wiki/Peer_Review) ist zur Qualitätssicherung gedacht und euer Sicherheitsnetz. Sie ist keine Kontrolle der Arbeit des Klimachecker bzw. des Lokalteams. Die Peer Review hat nur zur Aufgabe die angeführten Quellen zu verifizieren und die Beschreibung der Bewertung auf Plausibilität zu prüfen. Die Qualiätssicherung von Stadt.Land.Klima! nimmt keine Änderungen an den Bewertungen vor, sondern gibt sie zur Überarbeitung an das Lokalteam.
