@@ -1,4 +1,6 @@
 Vor der **Bewertung** des Stands deiner Kommune in Sachen Klimaschutz steht eine umfassende **Recherche**.
+> Hinweis: Bitte auch [Einführungs ins Backend](https://github.com/Stadt-Land-Klima/Lokalteams/wiki/Einf%C3%BChrung-ins-Backend) lesen.
+
 
 Die Informationen und Daten zur Bewertung des Stands der Erfüllung der Maßnahmen in deiner Kommune muss du meist selbst recherchieren.
 Bei den Recherchen bist du auf das Internet und den darin von der Kommune und den Stadtwerken bzw. Grundversorger veröffentlichten Informationen und Daten angewiesen.
