@@ -21,6 +21,14 @@ Im Allgemeinen kann man die Reifegrade etwa wie folgt beschreiben:
 * **Dunkelgrün (1,00) – dauerhaft verankert / vorbildlich abgesichert**
   Die Maßnahme ist **strukturell abgesichert** (z. B. klare Zuständigkeiten, langfristige Finanzierung, verbindliche Standards, Monitoring) und nicht nur “Projekt”, sondern **Daueraufgabe**.
 
+#### Bewertung nach Qualitätskriterien
+
+Bei einigen Maßnahmen richtet sich die Bewertung nicht allein nach dem Stand der Umsetzung. Zusätzlich wird geprüft, wie gut die Maßnahme ausgestaltet ist. Dafür gibt es maßnahmenspezifische Qualitätskriterien, die erfüllt sein müssen oder mit Punkten gewichtet werden.
+
+Beispiel Verpackungssteuer (IWK_11): Eine eingeführte Verpackungssteuer erreicht zunächst Gelb. Für Hellgrün müssen mindestens 8 von 14 Qualitätspunkten, für Dunkelgrün mindestens 12 Punkte erreicht werden.
+
+Die oben beschriebenen Reifegrade dienen daher als allgemeine Orientierung. Verbindlich sind immer die Bewertungskriterien der jeweiligen Maßnahme.
+
 > Merksatz: **Das Netzwerk von Stadt.Land.Klima! steht immer zur Unterstützung bereit.**
 
 ---
